@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-11-24
+last_updated: 2026-12-02
 ---
 
 # Evaluation / Benchmark AI
@@ -90,6 +90,10 @@ Per gli agenti il processo e' piu' complesso: lo stato esterno (database, browse
 - Xiong e Luo et al., "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery", 2026. https://arxiv.org/abs/2604.25256
 
 ## Aggiornamenti
+
+### 2026-12-02
+
+Amazon rilascia Ergo (1 dicembre, AWS re:Invent), modello open-weight da 1,1 trilioni di parametri, dichiarando che e' il miglior modello open-weight testato da Amazon e che resta competitivo con i modelli proprietari di punta. E' un altro caso del pattern "framing vendor sul benchmark di lancio" gia' tracciato in questa scheda, qui con una variante specifica: la copertura secondaria diverge su quali modelli proprietari Ergo superebbe in coding (una fonte cita GPT-5.5 e Claude Opus 4.8, l'headline di un'altra parla di un confronto con Claude Opus 5.5), segno che nemmeno le testate concordano su quale sia il confronto di riferimento scelto dal vendor — un problema distinto dalla divergenza tra framing vendor e misurazione indipendente (caso Gemini 4 Neon, 24 novembre), perche' qui la divergenza e' tra fonti secondarie sulla stessa comunicazione originale, non tra il vendor e una terza parte. Sul fronte inference performance, le cifre di velocita' del chip abbinato Trainium3SR (da "oltre 400 token/secondo" a "fino a 2.200 token/secondo" secondo le fonti) restano un'ulteriore istanza della distinzione, gia' consolidata in questa scheda, tra benchmark di capability e metriche di costo/velocita'. [Digest 2026-12-02](../../digest/2026/12/02.md)
 
 ### 2026-11-24
 

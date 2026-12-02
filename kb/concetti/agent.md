@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-11-24
+last_updated: 2026-12-02
 ---
 
 # AI Agent
@@ -122,6 +122,10 @@ Pattern di rollout. Il deployment di agenti in azienda segue tipicamente tre fas
 Telemetria distribuita. Un agente che fa 50 step distribuiti tra LLM, database, API esterne genera traccia complessa. Standardizzare con OpenTelemetry, attributi span dedicati (model.name, tool.name, tokens.input, tokens.output, cost.usd), correlation id per sessione utente e per task. Senza questi, il debugging di un fail in produzione consuma ore; con essi, minuti.
 
 ## Aggiornamenti
+
+### 2026-12-02
+
+AWS lancia Shared Kiro Crew (30 novembre - 1 dicembre, re:Invent), che estende l'agente di coding Kiro da singolo sviluppatore a intero team: una crew condivisa opera sotto un'identita' macchina dedicata invece che sotto l'account individuale, con permessi e budget di inferenza propri, e le correzioni fatte da un membro del team diventano memorie o skill riutilizzabili dagli altri (importabili anche da Claude Code e Codex). Il caso e' la quarta istanza in questa scheda del pattern "agente con identita' propria persistente", dopo Entra Agent ID di Microsoft (identita' individuale per agente personale, 24 novembre), Claude Tag (identita' condivisa a livello di workspace Slack, 28 giugno) e Agent 365 (inventario e governance aggregata, GA 3 maggio): la variante qui e' un'identita' unica condivisa da un intero team umano per un singolo agente di coding, distinta sia dall'identita' individuale di Entra Agent ID sia dal control plane aggregato di Agent 365. AWS dichiara esplicitamente un limite di governance ancora aperto: tutti i membri con accesso a una crew condivisa hanno gli stessi permessi su di essa, senza differenziazione interna; per repository o dati distinti la raccomandazione e' usare crew separate invece di un controllo granulare, non ancora disponibile. [Digest 2026-12-02](../../digest/2026/12/02.md)
 
 ### 2026-11-24
 
