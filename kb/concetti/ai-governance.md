@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-11-10
+last_updated: 2026-12-02
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-02
+
+Anthropic rinvia di almeno sei settimane il pretraining del prossimo modello di punta (da novembre a gennaio, con possibilita' di ulteriore rinvio) e sposta oltre 100 persone dalle capability (reinforcement learning, pretraining, inferenza) ad allineamento, sicurezza e safeguard, secondo copertura concordante del 30 novembre - 1 dicembre; un saggio di Dario Amodei attribuisce la decisione alla necessita' di rafforzare la sicurezza dei pesi dei modelli e la qualita' dell'allineamento, dichiarando esplicitamente che non e' stata causata da un incidente di sicurezza ne' da un timore concreto di uno specifico incidente imminente. Anthropic si impegna anche a un periodo di attesa di 14 giorni prima di usare un nuovo modello per addestrarne il successore, e Amodei propone cinque linee guida di policy — tra cui autorita' governativa di testare e bloccare rilasci, auditor indipendenti sul modello dei regolatori bancari, pause di sviluppo imposte per legge. Rispetto al filone gia' tracciato in questa scheda — l'autoregolamentazione volontaria dei laboratori che si fa progressivamente piu' vincolante e operativa, dall'essay "We Must Pace the Frontier" (12 settembre, impegno dichiarato su valutatori terzi) alla sospensione auto-imposta di OpenAI su Astra per rischio cyber (7 agosto) — questo caso e' il primo in cui un laboratorio frontier esegue concretamente un rinvio misurabile e quantificato (settimane, persone, giorni di attesa) della propria roadmap di pretraining, invece di limitarsi a proporlo o a motivarlo con una soglia di rischio specifica gia' raggiunta. Nota di cautela: il testo del saggio di Amodei non e' stato letto su fonte primaria verificata in questa run (darioamodei.com o anthropic.com non mostravano ancora l'annuncio al momento del fetch); i dettagli operativi sono concordanti su piu' fonti secondarie indipendenti. [Digest 2026-12-02](../../digest/2026/12/02.md)
 
 ### 2026-11-10
 
