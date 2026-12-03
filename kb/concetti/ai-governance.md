@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-11-10
+last_updated: 2026-12-03
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-03
+
+Entrano in vigore il 2 dicembre due scadenze distinte dell'AI Act europeo, entrambe gia' note nel calendario normativo ma mai prima tracciate in questa scheda come eventi effettivi: l'estensione dell'articolo 5 che vieta la costruzione e la distribuzione di app "nudificanti" (immagini, video o audio sessualmente espliciti e non consensuali di persone reali) e di strumenti che generano materiale pedopornografico, con sanzioni fino a 35 milioni di euro o il 7% del fatturato globale; e l'obbligo di marcatura leggibile da macchina dell'articolo 50(2) per i provider di contenuto sintetico gia' sul mercato prima del 2 agosto 2026, che estende ai ritardatari lo stesso requisito di watermarking gia' vincolante dal 2 agosto 2026 per i nuovi provider (Transparency Code, aggiornamento del 2026-08-13). Rispetto a tutti i meccanismi AI Act gia' tracciati in questa scheda — enforcement GPAI con potere sanzionatorio (2 agosto 2026) e watermarking volontario anticipato dai lab (Anthropic, 11 agosto 2026) — questo e' il primo caso di un divieto assoluto di categoria di prodotto (non un obbligo di trasparenza o un requisito ad alto rischio) che entra effettivamente in vigore, mentre gli obblighi piu' onerosi per i sistemi ad alto rischio restano posticipati rispettivamente a dicembre 2027 e agosto 2028. TechPolicy Press segnala che diverse autorita' nazionali non hanno ancora i poteri di enforcement necessari per applicare il divieto nella pratica, un rischio di implementazione distinto dall'entrata in vigore formale della norma. [Digest 2026-12-03](../../digest/2026/12/03.md)
 
 ### 2026-11-10
 
