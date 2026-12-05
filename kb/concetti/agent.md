@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-11-24
+last_updated: 2026-12-05
 ---
 
 # AI Agent
@@ -278,3 +278,9 @@ WorkBench Revisited (arXiv:2606.13715, giugno 2026, copertura mancata dal 10 giu
 ### 2026-11-23
 
 Perplexity lancia Teammates (4-6 novembre, missed coverage, date non riconciliate tra le fonti): agenti AI pensati per prendere in carico lavoro continuativo con stato persistente, non singoli prompt, costruiti sulla piattaforma esistente Perplexity Computer. L'accesso e' una research preview limitata al sito web e riservata ai soli abbonati Max (200 dollari/mese); app native per iOS sono annunciate senza data. Il caso e' un'ulteriore istanza del pattern "agente persistente per lavoro continuativo" gia' tracciato in questa scheda per Writer (trigger event-based, digest 05-04), Microsoft Agent 365 (governance GA, digest 05-03) e Claude Tag (ambient team member su Slack, digest 06-28): qui applicato per la prima volta a un prodotto consumer/pro con limite di accesso esplicito legato al piano di abbonamento, non alla verifica enterprise. [Digest 2026-11-23](../../digest/2026/11/23.md)
+
+### 2026-12-05
+
+GitHub porta in preview su Copilot per JetBrains la funzionalita' Automation (30 novembre 2026): task agentici schedulabili su base ricorrente, finora disponibili solo per il cloud agent/app Copilot e non per il plugin JetBrains. Contestualmente il supporto MCP server integrato passa da preview a general availability per JetBrains IDE 2026.1 e successive. Il caso estende a un nuovo ambiente (JetBrains IDE) il pattern di agente schedulato/ricorrente gia' tracciato in questa scheda per prodotti ambient a livello enterprise/consumer (Writer, Microsoft Agent 365/Autopilot, Gemini Spark). Nota di cautela: la pagina ufficiale github.blog non e' stata letta a fonte primaria in questa run (fetch diretto bloccato); l'unica copertura indipendente reperita e' un riassunto editoriale dello stesso giorno (TechBytes), senza una seconda fonte che ne discuta il merito in modo indipendente.
+
+Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8B di valutazione, digest 05-05), chiude il 23 novembre 2026 (missed coverage) un Series F da $1,75 miliardi che raddoppia la valutazione a $30 miliardi in sei mesi, guidato da Greenoaks e Lightspeed Venture Partners. Il round conferma il ritmo di capitalizzazione del segmento degli agenti enterprise di customer service, gia' segnalato a maggio come il piu' grande round per un pure-play del settore: qui raddoppia la valutazione in meta' del tempo impiegato a raggiungere quella precedente. [Digest 2026-12-05](../../digest/2026/12/05.md)

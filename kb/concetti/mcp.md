@@ -3,7 +3,7 @@ name: Model Context Protocol
 aliases: [MCP, Model Context Protocol, protocollo MCP]
 categoria: infrastruttura
 created: 2026-04-28
-last_updated: 2026-06-01
+last_updated: 2026-12-05
 ---
 
 # Model Context Protocol
@@ -156,3 +156,7 @@ Secondo, la sicurezza del deployment enterprise: Claude Managed Agents introduce
 Terzo, la toolchain: l'acquisizione di Stainless da parte di Anthropic ([digest 05-19](../../digest/2026/05/19.md), [digest 05-27](../../digest/2026/05/27.md)) porta in casa l'infrastruttura che generava automaticamente SDK e MCP server da OpenAPI per OpenAI, Google e Cloudflare — un segnale del valore strategico attribuito al layer di generazione MCP.
 
 Sul piano della specifica, oltre alle novita' viste nei digest, vale la pena registrare la maturazione del protocollo intervenuta nel novembre 2025 (primo anniversario): la revisione 2025-11-25 ha introdotto i Tasks asincroni ("call-now, fetch-later"), la URL Mode Elicitation (SEP-1036), il Sampling con tool (SEP-1577), l'Extensions framework e le Authorization Extensions (OAuth client-credentials, SEP-1046), in modo backward compatible. E' inoltre operativo il registry ufficiale registry.modelcontextprotocol.io, che a fine maggio 2026 indicizza dell'ordine di 9.000+ server. La scheda e' stata riscritta in profondita': aggiunte le sezioni su Tasks/elicitation/sampling-con-tool nel "Come funziona", il pattern vendor-managed server in "Varianti", l'esempio asincrono e l'esempio con MCP tunnel in "Esempi pratici", e aggiornate le note operative su versioning e registry. Fonti spec verificate: blog.modelcontextprotocol.io e modelcontextprotocol.io.
+
+### 2026-12-05
+
+Anthropic introduce Skills over MCP in beta pubblica e porta i primitivi Tasks ed Elicitation — gia' nella specifica 2025-11-25 descritta in questa scheda — a general availability in Claude (24 novembre 2026, rollout in Claude Code dalla versione 2.1.332 del 25 novembre). Skills over MCP e' una novita' non ancora coperta qui: un server MCP puo' ora pubblicare, insieme ai propri tool, skill (playbook/istruzioni step-by-step) che Claude carica solo quando necessario, mantenendo basso l'uso di contesto senza richiedere installazioni lato utente (esempi citati da Anthropic: Shopify, HubSpot, Atlassian, Carta in arrivo). Tasks in GA permette ai server di eseguire job lunghi o intere agent loop in background (es. ZoomInfo per ricerche approfondite); Elicitation in GA lascia a un server la possibilita' di interrompere una chiamata per richiedere conferma umana prima di azioni rischiose (Supabase sui costi, Railway sulla rimozione di servizi, GitHub sull'eliminazione di repository) — e' l'implementazione in produzione della URL Mode Elicitation (SEP-1036) gia' descritta nella sezione "Come funziona" di questa scheda. Anthropic fornisce per la prima volta numeri di adozione aggregati del protocollo: oltre 700 milioni di download mensili dell'SDK MCP e oltre 10.000 connettori MCP per Claude; dichiara inoltre che il tool search puo' ridurre l'uso di contesto di oltre l'85% in setup multi-server. Skills over MCP e' attivo di default sui piani Pro/Max/Ultra, va abilitato da un admin su Team, resta "coming soon" su Enterprise. [Digest 2026-12-05](../../digest/2026/12/05.md)

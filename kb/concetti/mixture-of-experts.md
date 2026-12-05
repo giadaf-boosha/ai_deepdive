@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-08-15
+last_updated: 2026-12-05
 ---
 
 # Mixture of Experts
@@ -132,3 +132,7 @@ Tre modelli open-weight per il coding agentico rilasciati nella settimana del ba
 ### 2026-07-09
 
 NVIDIA estende il MoE a un caso d'uso multimodale nuovo per la scheda: Audex (Nemotron-Labs-Audex-30B-A3B, 7 luglio) e' un decoder Transformer MoE unificato audio-testo, 30B totali / 3B attivi, costruito su un backbone testo-only ibrido Mamba-Transformer (Nemotron-Cascade-2-30B-A3B, 52 layer, 128 expert instradabili, 6 attivati). La novita' architetturale rispetto ai casi precedenti (DiffusionGemma su backbone diffusivo, digest 06-12) e' che audio e testo condividono lo stesso spazio di token durante la generazione: l'audio viene codificato e proiettato nell'embedding testuale, poi processato insieme ai token di testo con lo stesso meccanismo di routing MoE. Il training combina 157,4B token audio e 320,5B token testuali con training supervisionato multi-stage, RL a cascata solo-testo e distillazione on-policy multi-dominio. Il risultato dichiarato — preservazione delle capacita' di reasoning, allineamento e long-context del backbone testuale con regressione marginale o nulla, mentre il modello acquisisce comprensione/generazione audio — conferma che la sparsita' del MoE assorbe l'aggiunta di una modalita' intera senza il trade-off netto capacita'-vs-specializzazione tipico dei modelli densi multimodali. Checkpoint (Audex-30B-A3B e la variante piu' piccola Audex-2B) su Hugging Face, licenza non commerciale. [Digest 2026-07-09](../../digest/2026/07/09.md)
+
+### 2026-12-05
+
+KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione definitiva di Raon-1 mini, primo modello linguistico in-house dello studio: un MoE open-weight (Apache 2.0) da 28,8 miliardi di parametri totali con circa 4,3 miliardi attivi per token e finestra di contesto da 262.000 token, addestrato da zero (non un fine-tuning di un modello esistente). Sui benchmark dichiarati, GPQA Diamond sale a 86,0 — il piu' alto riportato nel suo gruppo di modelli MoE comparabili, sopra Qwen3.6-35B-A3B (83,2) e Gemma 4 26B-A4B (80,7) — mentre AIME 2026 arriva a 96,7 e SWE-bench Verified (harness mini-SWE-agent) a 71,0. E' il primo caso tracciato in questa scheda di un produttore di videogiochi che entra nei foundation model MoE open-weight con un modello addestrato internamente da zero, un profilo di attore distinto sia dai lab AI dedicati sia dai laboratori cinesi (Alibaba, Moonshot, Z.ai, DeepSeek) che dominano finora la fascia open-weight MoE qui tracciata. [Digest 2026-12-05](../../digest/2026/12/05.md)
