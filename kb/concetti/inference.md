@@ -3,7 +3,7 @@ name: Inference
 aliases: [inference, inferenza, serving, generation, decoding]
 categoria: infrastruttura
 created: 2026-04-28
-last_updated: 2026-11-09
+last_updated: 2026-12-07
 ---
 
 # Inference
@@ -231,3 +231,7 @@ Due sviluppi distinti, entrambi in continuita' diretta con filoni gia' tracciati
 ### 2026-11-09
 
 Fal, infrastruttura di inferenza specializzata in modelli generativi per immagini e video, chiude un Series F da 1,3 miliardi di dollari guidato da Bessemer Venture Partners (3 novembre), che raddoppia la valutazione a 16 miliardi di dollari rispetto agli 8 miliardi di aprile. Il round si somma a un Series E da 350 milioni guidato da Sequoia (aprile) per un totale di circa 1,65 miliardi raccolti nei due round; partecipano anche Nvidia, Sound Ventures, HOF Capital e T. Rowe Price. Bloomberg riporta un fatturato annualizzato sopra gli 800 milioni di dollari; i fondi vanno dichiaratamente a piu' capacita' di calcolo e crescita del team. Il caso estende il filone del finanziamento dell'infrastruttura di inferenza AI gia' tracciato in questa scheda per Tenstorrent (Series E, 19 ottobre, silicio alternativo per inferenza) e Together AI (Series C, 1 luglio, neocloud per modelli open-weight): Fal ne rappresenta una terza variante, un provider di inferenza verticale specializzato nella generazione multimodale (immagini e video) invece che nel silicio o nel serving generalista di LLM testuali. [Digest 2026-11-09](../../digest/2026/11/09.md)
+
+### 2026-12-07
+
+Baseten, provider di infrastruttura di inferenza generalista (serving di modelli custom e open-weight per clienti enterprise), chiude un Series G da 3 miliardi di dollari eseguito in due tranche a 26 e 30 miliardi di valutazione (3 dicembre), guidato da Sands Capital e Altimeter Capital con la partecipazione di Nvidia e CapitalG. Sei mesi prima, a giugno, Baseten aveva raccolto 1,5 miliardi di dollari a una valutazione tra 11 e 13 miliardi: la nuova cifra segnala una crescita di oltre il doppio in sei mesi. Il caso estende il filone del finanziamento dell'infrastruttura di inferenza AI gia' tracciato in questa scheda per Fal (Series F, 3 novembre, inferenza multimodale verticale) e Together AI (Series C, 1 luglio, neocloud open-weight): Baseten ne rappresenta una quarta variante, un provider di serving generalista per modelli custom enterprise invece che un neocloud generico o uno specialista multimodale. Il ritmo di raccolta (triplicazione o piu' della valutazione in sei mesi) e' coerente con quello osservato nello stesso periodo per altri player dell'AI infrastructure (Cognition, coperto nello stesso digest in sezione Business & strategia). [Digest 2026-12-07](../../digest/2026/12/07.md)
