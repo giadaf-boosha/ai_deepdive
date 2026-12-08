@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-11-10
+last_updated: 2026-12-08
 ---
 
 # AI Governance
@@ -240,3 +240,7 @@ Demis Hassabis (CEO Google DeepMind) pubblica il 14 luglio un manifesto personal
 ### 2026-09-03
 
 Il caso Astra tracciato nell'aggiornamento del 13 agosto passa da cautela precauzionale a classificazione formale. OpenAI conferma il 1 settembre che Astra e' il primo proprio modello a superare concretamente — non piu' solo "non escludere di superare" — la soglia "Critical" di rischio cyber del Preparedness Framework: la fascia piu' alta prevista dal framework, riservata a capacita' di identificare e sfruttare autonomamente vulnerabilita' zero-day su sistemi "hardened" reali o di ideare ed eseguire end-to-end attacchi inediti da un obiettivo di alto livello. Sul nuovo ExploitBench, benchmark interno che misura la capacita' di violare vulnerabilita' di sistema note, Astra ottiene punteggio pieno; OpenAI dichiara inoltre che il modello individua falle sconosciute e le sfrutta senza guida umana. A differenza della pausa di sviluppo di agosto — un caso di auto-limitazione preventiva prima ancora di conoscere l'esito della valutazione — qui la soglia e' stata raggiunta e riconosciuta pubblicamente, e la risposta di governance non e' un blocco ma un accesso graduale e controllato: alpha ristretta, poi una fase denominata "Daybreak Blue", prima di un rilascio piu' ampio. E' il primo caso in questa scheda in cui la sequenza "responsible scaling policy dichiarata -> soglia numerica raggiunta -> gating dell'accesso invece del blocco totale" si completa interamente in pubblico nell'arco di tre settimane, offrendo un contro-esempio diretto rispetto al precedente Fable 5/Mythos 5 di giugno, dove la soglia critica era stata superata senza preavviso e la risposta era arrivata da un governo esterno anziche' dal framework interno del lab. [Digest 2026-09-03](../../digest/2026/09/03.md)
+
+### 2026-12-08
+
+Entrano in vigore nell'UE il 2 dicembre il divieto delle app "nudifier" (sistemi che generano immagini intime non consensuali o materiale pedopornografico, sanzioni fino a 35 milioni di euro o 7% del turnover globale) e la scadenza ridotta — da sei a tre mesi, introdotta dal Digital Omnibus del 29 giugno gia' tracciato in questa scheda — per gli obblighi di trasparenza e watermarking sui contenuti AI-generati dei sistemi gia' sul mercato prima del 2 agosto 2026. E' il primo caso in questa scheda di un divieto normativo europeo diretto su una categoria di output generativo specifica (immagini intime non consensuali) invece che su una soglia di rischio per sistema o per capacita' computazionale, e si affianca al divieto cinese sui companion antropomorfi (digest 16 luglio) come secondo esempio del 2026 di un regolatore che vieta per legge un'intera categoria funzionale di output AI invece di imporre solo requisiti di trasparenza o conformita'. [Digest 2026-12-08](../../digest/2026/12/08.md)

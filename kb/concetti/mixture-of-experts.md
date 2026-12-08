@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-05
+last_updated: 2026-12-08
 ---
 
 # Mixture of Experts
@@ -136,3 +136,7 @@ NVIDIA estende il MoE a un caso d'uso multimodale nuovo per la scheda: Audex (Ne
 ### 2026-12-05
 
 KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione definitiva di Raon-1 mini, primo modello linguistico in-house dello studio: un MoE open-weight (Apache 2.0) da 28,8 miliardi di parametri totali con circa 4,3 miliardi attivi per token e finestra di contesto da 262.000 token, addestrato da zero (non un fine-tuning di un modello esistente). Sui benchmark dichiarati, GPQA Diamond sale a 86,0 — il piu' alto riportato nel suo gruppo di modelli MoE comparabili, sopra Qwen3.6-35B-A3B (83,2) e Gemma 4 26B-A4B (80,7) — mentre AIME 2026 arriva a 96,7 e SWE-bench Verified (harness mini-SWE-agent) a 71,0. E' il primo caso tracciato in questa scheda di un produttore di videogiochi che entra nei foundation model MoE open-weight con un modello addestrato internamente da zero, un profilo di attore distinto sia dai lab AI dedicati sia dai laboratori cinesi (Alibaba, Moonshot, Z.ai, DeepSeek) che dominano finora la fascia open-weight MoE qui tracciata. [Digest 2026-12-05](../../digest/2026/12/05.md)
+
+### 2026-12-08
+
+Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia Qwen4 e primo caso in questa scheda di un MoE multimodale (testo, immagini, video) con finestra di contesto nativa a 1.048.576 token. La rete principale e' da circa 35 miliardi di parametri totali (56-57 miliardi includendo gli embedding per-layer secondo Hugging Face) con una quota attiva per token stimata tra 3 e 3,8 miliardi secondo le fonti — una discrepanza non riconciliata tra il post ufficiale Alibaba e la model card Hugging Face, diversa in natura dalle discrepanze di arrotondamento gia' viste per Raon-1 mini (digest 5 dicembre). Licenza Apache 2.0, pesi su Hugging Face e ModelScope, supporto day-0 in transformers, llama.cpp, vLLM, SGLang e MLX. Il dato rilevante per il filone MoE cinese gia' tracciato qui (Qwen3.8-Max, Qwen3.6-35B-A3B) e' che Qwen4-35B-A3B resta dietro a Qwen3.8-Flash-Next su alcuni benchmark agentic come Terminal-Bench secondo i soli dati vendor: la nuova generazione non sostituisce automaticamente la precedente su ogni asse di capacita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
