@@ -3,7 +3,7 @@ name: Reinforcement Learning from Human Feedback
 aliases: [RLHF, reinforcement learning from human feedback, allineamento RL, RLAIF]
 categoria: training
 created: 2026-04-28
-last_updated: 2026-06-13
+last_updated: 2026-12-09
 ---
 
 # Reinforcement Learning from Human Feedback
@@ -127,3 +127,7 @@ Mese denso di ricerca su RLHF e dintorni, senza un singolo evento landmark ma co
 ### 2026-06-13
 
 DRPO (arXiv 2606.09821, 8 giugno, 4 fonti, Yao et al., Tencent-Hunyuan UniRL). Il paper affronta l'instabilita' di training introdotta dalle regolarizzazioni a divergenza dura in algoritmi come DPPO, che mascherano i token dove la policy si allontana troppo dal modello di riferimento, creando discontinuita' nel gradiente. DRPO sostituisce la maschera dura con un regolarizzatore quadratico smooth pesato sull'advantage: l'aggiornamento e' sempre continuo, ma il peso del gradiente decresce man mano che la policy si discosta dal reference, realizzando un vincolo morbido al posto del taglio netto. Il risultato pratico dichiarato e' miglioramento di stabilita' e sample efficiency su scale di modello, architetture e precisioni diverse. Implementato nel framework UniRL di Tencent-Hunyuan. Nel panorama degli algoritmi di post-training (PPO, GRPO, DPO, GXPO, FPO), DRPO si posiziona come sostituto drop-in per i casi in cui la hard divergence regularization produce training instabile, senza richiedere cambiamenti architetturali. [Digest 2026-06-13](../../digest/2026/06/13.md)
+
+### 2026-12-09
+
+Google Research presenta (blog del 4 dicembre, missed coverage) commitment tuning, una famiglia di loss che tratta SFT e RLVR non come due fasi separate della pipeline ma come i due estremi di un unico spettro parametrizzato da uno scalare q: q=0 e' RLVR puro, q=1 e' SFT su rationale annotati. Dall'interpolazione derivano due algoritmi: Gradient-Amplified RL (GARL), che campiona le catene di [chain of thought](./chain-of-thought.md) dal modello stesso e amplifica il gradiente RL risultante, e Posterior-Attenuated Fine-Tuning (PAFT), che copre la parte opposta dello spettro. Su Qwen3 0,6B, Qwen3 8B e Gemma4 E4B, con il 20% di label corrotte nel training set, il setting q=0,75 perde al massimo il 3% di accuratezza contro un calo del 12-29% del puro SFT (q=1) — un risultato di robustezza al rumore nelle label che la tabella delle varianti di questa scheda non aveva ancora documentato esplicitamente per il confronto diretto SFT-vs-RLVR. [Digest 2026-12-09](../../digest/2026/12/09.md)
