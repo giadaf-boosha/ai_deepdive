@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # Mixture of Experts
@@ -140,3 +140,7 @@ KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione 
 ### 2026-12-08
 
 Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia Qwen4 e primo caso in questa scheda di un MoE multimodale (testo, immagini, video) con finestra di contesto nativa a 1.048.576 token. La rete principale e' da circa 35 miliardi di parametri totali (56-57 miliardi includendo gli embedding per-layer secondo Hugging Face) con una quota attiva per token stimata tra 3 e 3,8 miliardi secondo le fonti — una discrepanza non riconciliata tra il post ufficiale Alibaba e la model card Hugging Face, diversa in natura dalle discrepanze di arrotondamento gia' viste per Raon-1 mini (digest 5 dicembre). Licenza Apache 2.0, pesi su Hugging Face e ModelScope, supporto day-0 in transformers, llama.cpp, vLLM, SGLang e MLX. Il dato rilevante per il filone MoE cinese gia' tracciato qui (Qwen3.8-Max, Qwen3.6-35B-A3B) e' che Qwen4-35B-A3B resta dietro a Qwen3.8-Flash-Next su alcuni benchmark agentic come Terminal-Bench secondo i soli dati vendor: la nuova generazione non sostituisce automaticamente la precedente su ogni asse di capacita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-09
+
+Due rilasci MoE missed coverage di inizio dicembre estendono il filone tracciato qui. Amazon presenta il 1 dicembre a AWS re:Invent Ergo, suo primo modello open-weight: un MoE da 1,1 trilioni di parametri totali con 55 miliardi attivi per token, contesto 1M token, servito su chip proprietari Trainium3 (>400 token/s dichiarati). E' il primo caso in questa scheda in cui un grande cloud provider USA — non un lab AI dedicato, non un laboratorio cinese, non uno studio di videogiochi come KRAFTON (25 novembre) — entra nei foundation model MoE open-weight a scala frontier. MiniMax lancia il 3 dicembre M4, flagship multimodale MoE da 2,74 trilioni di parametri totali con 66 miliardi attivi e contesto 1M token, ma con una particolarita' rispetto a tutti i casi gia' tracciati qui: i pesi "open" sono annunciati ma non ancora pubblicati al momento del lancio, con MiniMax che promette il rilascio "entro poche settimane" dopo verifiche di sicurezza — un disaccoppiamento tra annuncio del modello e disponibilita' effettiva dei pesi piu' marcato del semplice ritardo gia' visto per Qwen3.8-Max o LongCat-2.0. M4 introduce anche un'edizione "Cyber" separata ad accesso riservato, in continuita' con il pattern di gating per capacita' critiche gia' tracciato in `kb/concetti/ai-governance.md` per GPT-6 Cyber e Gemini 4 Carbon. [Digest 2026-12-09](../../digest/2026/12/09.md)

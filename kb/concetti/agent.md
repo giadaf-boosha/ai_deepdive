@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # AI Agent
@@ -288,3 +288,7 @@ Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8
 ### 2026-12-08
 
 Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance. OpenAI estende il 2 dicembre i propri agenti "Dots" — gia' limitati ai piani a pagamento piu' alti da settembre — a tutti gli utenti ChatGPT Plus, in rollout globale e attivi di default su ChatGPT Enterprise: con approvazione dell'utente possono compilare login salvati e, negli USA, completare checkout tramite ChatGPT Wallet, con una vista "Activity" per monitorare e interrompere i task. SpaceX unifica (30 novembre, missed coverage) i propri due prodotti di coding agent, Cursor (acquisita per $60 miliardi ad aprile) e Grok Build (lanciato maggio-luglio), sotto il solo brand Grok Build con Grok 4.5 come modello di default: un consolidamento diretto nel mercato dei coding agent dove competono anche Claude Code e Codex. F5 acquisisce per circa 700 milioni di dollari Zenity, startup che monitora quali agenti AI un'azienda usa o costruisce e blocca azioni fuori perimetro: e' il primo caso in questa scheda di un'acquisizione dedicata specificamente alla sicurezza/governance degli agenti come categoria di prodotto a se stante, distinta sia dai control plane di governance costruiti internamente dai vendor di modelli (Microsoft Agent 365) sia dai sistemi di scanning agentico di un singolo lab (MDASH): qui la governance degli agenti diventa un mercato di sicurezza indipendente in cui un vendor di infrastruttura di rete (F5) investe tramite M&A. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-09
+
+Viktor, startup di Varsavia che vende un agente AI "AI employee" integrato in Slack e Teams, chiude il 7 dicembre un Series B da 100 milioni di dollari a una valutazione di 2 miliardi di dollari, guidato da DST Global: quadruplica la valutazione in sette mesi rispetto al Series A di maggio 2026 ($75M a $450M, guidato da Accel). Il caso estende il filone del finanziamento degli agenti enterprise persistenti gia' tracciato qui per Sierra (Series F, [digest 2026-12-05](../../digest/2026/12/05.md)): a differenza di Sierra (customer service), Viktor applica il pattern "agente persistente con stato" al ruolo generico di "dipendente AI" dentro i tool di collaborazione aziendale, un posizionamento di prodotto piu' vicino a Claude Tag e Microsoft Agent 365/Autopilot che al customer service verticale. [Digest 2026-12-09](../../digest/2026/12/09.md)
