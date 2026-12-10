@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # AI Agent
@@ -288,3 +288,7 @@ Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8
 ### 2026-12-08
 
 Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance. OpenAI estende il 2 dicembre i propri agenti "Dots" — gia' limitati ai piani a pagamento piu' alti da settembre — a tutti gli utenti ChatGPT Plus, in rollout globale e attivi di default su ChatGPT Enterprise: con approvazione dell'utente possono compilare login salvati e, negli USA, completare checkout tramite ChatGPT Wallet, con una vista "Activity" per monitorare e interrompere i task. SpaceX unifica (30 novembre, missed coverage) i propri due prodotti di coding agent, Cursor (acquisita per $60 miliardi ad aprile) e Grok Build (lanciato maggio-luglio), sotto il solo brand Grok Build con Grok 4.5 come modello di default: un consolidamento diretto nel mercato dei coding agent dove competono anche Claude Code e Codex. F5 acquisisce per circa 700 milioni di dollari Zenity, startup che monitora quali agenti AI un'azienda usa o costruisce e blocca azioni fuori perimetro: e' il primo caso in questa scheda di un'acquisizione dedicata specificamente alla sicurezza/governance degli agenti come categoria di prodotto a se stante, distinta sia dai control plane di governance costruiti internamente dai vendor di modelli (Microsoft Agent 365) sia dai sistemi di scanning agentico di un singolo lab (MDASH): qui la governance degli agenti diventa un mercato di sicurezza indipendente in cui un vendor di infrastruttura di rete (F5) investe tramite M&A. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-10
+
+Quattro segnali che confermano la maturazione infrastrutturale ed economica degli agenti. Salesforce lancia (3-8 dicembre) Agent Memory e Agent Identity per Agentforce: identita' scoped e memoria condivisa su knowledge graph, con un componente "Context Assembly" che filtra dati e contesto in base ai permessi dell'agente — un control plane di governance identitaria analogo nello spirito a Microsoft Agent 365, qui applicato alla piattaforma Salesforce e interoperabile con Claude, ChatGPT, Copilot e Gemini via MCP; Computerworld segnala pero' che Salesforce non ha chiarito come i controlli vengono effettivamente applicati. Sul fronte economico, Cognition (Devin) chiude il 3 dicembre un round record di oltre 3 miliardi di dollari che triplica la valutazione a 78 miliardi in sette mesi, mentre la polacca Viktor chiude il 7 dicembre un Series B da 100 milioni a 2 miliardi di valutazione per il proprio agente "coworker" su Slack/Teams: due velocita' di capitalizzazione molto diverse (coding agent enterprise vs. agente generalista di team) nello stesso segmento. Sul fronte dei modelli specializzati, Allen Institute for AI rilascia il 2 dicembre MolmoWeb 2, famiglia open-weight di agenti web visuali (4B/9B/27B) con dataset e codice di training completamente aperti — un caso raro di trasparenza totale della receipt di training in un'area (web agent) dominata da modelli proprietari. [Digest 2026-12-10](../../digest/2026/12/10.md)
