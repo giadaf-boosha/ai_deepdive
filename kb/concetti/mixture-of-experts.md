@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Mixture of Experts
@@ -140,3 +140,7 @@ KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione 
 ### 2026-12-08
 
 Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia Qwen4 e primo caso in questa scheda di un MoE multimodale (testo, immagini, video) con finestra di contesto nativa a 1.048.576 token. La rete principale e' da circa 35 miliardi di parametri totali (56-57 miliardi includendo gli embedding per-layer secondo Hugging Face) con una quota attiva per token stimata tra 3 e 3,8 miliardi secondo le fonti — una discrepanza non riconciliata tra il post ufficiale Alibaba e la model card Hugging Face, diversa in natura dalle discrepanze di arrotondamento gia' viste per Raon-1 mini (digest 5 dicembre). Licenza Apache 2.0, pesi su Hugging Face e ModelScope, supporto day-0 in transformers, llama.cpp, vLLM, SGLang e MLX. Il dato rilevante per il filone MoE cinese gia' tracciato qui (Qwen3.8-Max, Qwen3.6-35B-A3B) e' che Qwen4-35B-A3B resta dietro a Qwen3.8-Flash-Next su alcuni benchmark agentic come Terminal-Bench secondo i soli dati vendor: la nuova generazione non sostituisce automaticamente la precedente su ogni asse di capacita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-10
+
+MiniMax rilascia il 3 dicembre M4, MoE nativamente multimodale da 2,74 trilioni di parametri totali e 66 miliardi attivi per token (ratio 1:41, il piu' estremo tracciato in questa scheda finora), con finestra di contesto a 1 milione di token. A differenza dei casi gia' tracciati per il filone MoE cinese (Qwen4-35B-A3B, Qwen3.6-35B-A3B), M4 e' accessibile solo via API a pagamento: i pesi "open-weight" sono annunciati ma non ancora rilasciati, uno scarto temporale tra annuncio e apertura effettiva dei pesi non visto nei casi precedenti di questa scheda. MiniMax dichiara, su 30 benchmark vendor contro Kimi K3.1 Pro, DeepSeek V4.1 Flash e GLM-5.3, il miglior punteggio open-weight su 27 su 30 — dato non verificato indipendentemente. [Digest 2026-12-10](../../digest/2026/12/10.md)

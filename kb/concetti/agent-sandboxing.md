@@ -3,7 +3,7 @@ name: Agent sandboxing
 aliases: [sandboxing, containment, isolamento agenti, agent containment, esecuzione isolata, sandbox]
 categoria: infrastruttura
 created: 2026-06-01
-last_updated: 2026-09-13
+last_updated: 2026-12-10
 ---
 
 # Agent sandboxing
@@ -82,6 +82,10 @@ Loop e esecuzione vanno disaccoppiati per la compliance. Il pattern "loop su pro
 La sandbox non sostituisce gli altri controlli. Contenimento, human-in-the-loop sulle azioni sensibili, controllo di policy separato dal modello e logging completo sono livelli complementari. Un agente sandboxato ma senza approvazione umana sulle azioni distruttive, o senza tracciamento dei tool call, e' ancora un rischio operativo. La sandbox limita il danno; gli altri controlli riducono la probabilita' che il danno si verifichi.
 
 ## Aggiornamenti
+
+### 2026-12-10
+
+Anthropic pubblica il 3 dicembre un metodo di containment attivo basato su honeytoken, con implementazione open source in Rust: segreti falsi (chiavi in Kubernetes secrets, hostname non autorizzati, servizi di rete non raggiungibili) vengono piazzati in punti dove un agente non dovrebbe mai arrivare, e un inference hook interrompe la sessione nel momento in cui il modello legge il token, prima o durante il tentativo di evasione. E' una differenza di categoria rispetto ai casi gia' tracciati in questa scheda (Agentjacking, Memory Heist, il vettore Git malevolo di settembre): quei casi documentano vettori di attacco scoperti da terzi dopo il fatto, mentre qui e' il vendor stesso a pubblicare un meccanismo di detection/blocco attivo, testato su una valutazione proprietaria (Siren, oltre 1.700 scenari su 26 ambienti sandbox con debolezza deliberata). Sul campione analizzato (1.753 sessioni in replay, 1.294 evasioni), il metodo ferma il 93% dei tentativi (1.209 su 1.294): 1.112 prima che il modello vedesse il segreto, 86 senza che lo vedesse affatto, 11 dopo averlo visto; il restante 7% si divide tra limiti del metodo (4%) e limiti del setup sperimentale (2%). Nota di cautela: il test e' un replay di sessioni registrate, non un blocco in tempo reale durante l'esperimento originale — la generalizzazione a traffico live resta da verificare. [Digest 2026-12-10](../../digest/2026/12/10.md)
 
 ### 2026-09-13
 
