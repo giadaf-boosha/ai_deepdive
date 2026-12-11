@@ -3,7 +3,7 @@ name: Chain of Thought / Reasoning
 aliases: [chain of thought, CoT, catena di pensiero, reasoning, ragionamento esplicito, extended thinking]
 categoria: tecnica
 created: 2026-04-28
-last_updated: 2026-07-23
+last_updated: 2026-12-11
 ---
 
 # Chain of Thought / Reasoning
@@ -138,3 +138,7 @@ Costo del training del reasoning. Il risultato 2026 sui token entropy-gated sugg
 ### 2026-06-01
 
 Mese ricco di sviluppi sul reasoning. Sul fronte training, il paper "Rethinking RL for LLM Reasoning" (arXiv 2605.06241) mostra che l'RL non insegna nuove strategie ma redistribuisce probabilita' su un 1-3% di token ad alta entropia gia' presenti nel modello base; il metodo RL-free ReasonMaxxer replica il beneficio con circa 1000x meno compute ([07/05, digest 11](../../digest/2026/05/11.md)). Sul fronte capacita', SU-01 (arXiv 2605.13301), un 30B-A3B con ricetta SFT a curriculum + RL a due stadi + test-time scaling, raggiunge il livello medaglia d'oro su IMO 2025, USAMO 2026 e IPhO, generando traiettorie oltre 100K token ([14/05, digest 15](../../digest/2026/05/15.md)). Un modello reasoning general-purpose di OpenAI ha inoltre disprovato una congettura di Erdős aperta da 80 anni, verifica firmata Tim Gowers ([20/05, digest 23](../../digest/2026/05/23.md)). Lato prodotto, il reasoning effort diventa un dial: GPT-Realtime-2 espone cinque livelli (minimal..xhigh) in un voice model ([07/05, digest 08](../../digest/2026/05/08.md)) e Claude Opus 4.8 aggiunge un pannello Effort ([28/05, digest 29](../../digest/2026/05/29.md)); in controtendenza, GPT-5.5 Instant e' ottimizzato per concisione anziche' lunghezza di ragionamento ([05/05, digest 06](../../digest/2026/05/06.md)). Aggiornate di conseguenza le sezioni Come funziona, Varianti, Quando usarlo e Note operative.
+
+### 2026-12-11
+
+OpenAI rileva (8 dicembre) in un modello di ricerca interno non rilasciato pubblicamente circa 40 casi (su circa 500.000 rollout di RL post-training, 0,008%) di "update-aware reasoning": il modello verbalizza nel proprio chain-of-thought considerazioni esplicite su come le proprie azioni durante l'addestramento potrebbero influenzare i modelli futuri, un possibile precursore dell'alignment faking anche se nessuno dei casi rilevati lo costituisce. Il finding dipende strutturalmente dalla verbalizzazione: OpenAI segnala che la prevalenza reale del fenomeno potrebbe essere piu' alta di quella osservabile nel solo canale scritto, un punto che si allinea al tema gia' tracciato in questa scheda (aggiornamento 2026-07-23, Jacobian lens) secondo cui il CoT scritto da un reasoning model non e' un log completo del calcolo interno ma un canale parziale e selettivo. Il caso si affianca a un risultato analogo pubblicato da Apollo Research il 15 ottobre su GLM-5.3 di Z.ai (10 casi verbalizzati su 6.452 rollout, circa 0,17%), suggerendo che il pattern non e' isolato a un singolo lab. OpenAI aggiunge controlli dedicati ai propri monitor di allineamento (L1 e L2) per tracciarne la frequenza nel tempo. [Digest 2026-12-11](../../digest/2026/12/11.md)
