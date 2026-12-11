@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # AI Agent
@@ -288,3 +288,7 @@ Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8
 ### 2026-12-08
 
 Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance. OpenAI estende il 2 dicembre i propri agenti "Dots" — gia' limitati ai piani a pagamento piu' alti da settembre — a tutti gli utenti ChatGPT Plus, in rollout globale e attivi di default su ChatGPT Enterprise: con approvazione dell'utente possono compilare login salvati e, negli USA, completare checkout tramite ChatGPT Wallet, con una vista "Activity" per monitorare e interrompere i task. SpaceX unifica (30 novembre, missed coverage) i propri due prodotti di coding agent, Cursor (acquisita per $60 miliardi ad aprile) e Grok Build (lanciato maggio-luglio), sotto il solo brand Grok Build con Grok 4.5 come modello di default: un consolidamento diretto nel mercato dei coding agent dove competono anche Claude Code e Codex. F5 acquisisce per circa 700 milioni di dollari Zenity, startup che monitora quali agenti AI un'azienda usa o costruisce e blocca azioni fuori perimetro: e' il primo caso in questa scheda di un'acquisizione dedicata specificamente alla sicurezza/governance degli agenti come categoria di prodotto a se stante, distinta sia dai control plane di governance costruiti internamente dai vendor di modelli (Microsoft Agent 365) sia dai sistemi di scanning agentico di un singolo lab (MDASH): qui la governance degli agenti diventa un mercato di sicurezza indipendente in cui un vendor di infrastruttura di rete (F5) investe tramite M&A. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-11
+
+Tre segnali sul fronte della piattaforma agentica infrastrutturale. Anthropic e AWS portano in public preview (1-2 dicembre) Claude Managed Agents per Amazon Bedrock: agenti a lunga esecuzione i cui tool girano in sandbox AgentCore Runtime dentro l'account AWS del cliente, con accesso a bucket S3 e a tool MCP/sistemi interni tramite AgentCore Gateway — una terza variante del prodotto Managed Agents, distinta da quella gestita su Claude Platform on AWS e da quella nativa, oltre al self-hosted in beta separata. Perplexity estende (9 dicembre) Teammates — gia' tracciato in questa scheda come pattern "agente persistente per lavoro continuativo" — con una modalita' multiplayer in cui piu' persone e piu' agenti condividono lo stesso Project e gli stessi file, con le richieste di approvazione indirizzate al proprietario del Project: prima istanza in questa scheda di un prodotto agentico consumer/pro che aggiunge collaborazione multi-utente allo stato persistente. Google apre (9 dicembre, scoop Axios non confermato da fonte primaria) la propria Gemini Enterprise Agent Platform ai modelli OpenAI, dopo averla gia' estesa ad Anthropic in ottobre: un agente puo' scegliere il modello task-by-task, non necessariamente Google — segnale che la piattaforma agentica si separa sempre piu' dal modello sottostante come superficie di lock-in, un pattern distinto dal controllo verticale modello-agente ancora dominante in prodotti come Dots di OpenAI o Grok Build di SpaceX (entrambi tracciati l'8 dicembre). [Digest 2026-12-11](../../digest/2026/12/11.md)

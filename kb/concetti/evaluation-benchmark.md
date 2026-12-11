@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-11-24
+last_updated: 2026-12-11
 ---
 
 # Evaluation / Benchmark AI
@@ -224,3 +224,7 @@ DeepSeek V4.1-Flash (10 settembre) segna 90,6 su Terminal-Bench 2.1 contro l'89,
 ### 2026-09-03
 
 Claude Fable 5.1 e Mythos 5.1 (Anthropic, 1 settembre) introducono Terminal-Bench-Science 0.1, primo benchmark pubblico che misura la capacita' di un modello di condurre un'investigazione scientifica end-to-end in un ambiente terminale: pianificare l'esperimento, eseguirlo, e verificare autonomamente il proprio lavoro. I risultati al lancio — Fable 5.1 52,6%, Fable 5 24,7%, Opus 5 29,0%, GPT-5.6 Sol 22,4%, standard error dichiarato 3,5-4,5 punti — mostrano un salto di oltre il doppio rispetto al modello precedente della stessa famiglia, un pattern gia' osservato per altri benchmark verticali di frontiera (vedi ad es. FrontierCode Diamond con Fable 5, voce 2026-06-10) ma qui applicato per la prima volta a un task esplicitamente scientifico end-to-end anziche' di sola programmazione. In parallelo, Terminal-Bench 4.0 aggiorna la serie Terminal-Bench (2.0 -> 2.1 -> 4.0, salto di versione non spiegato pubblicamente da Anthropic) con Fable 5.1 a 55,8% contro il 42,0% di Fable 5, e Mythos 5.1 — variante identica con safeguard piu' leggere, riservata a organizzazioni verificate — a 60,9%, cinque punti sopra Fable 5.1. Il caso conferma il pattern gia' tracciato in questa scheda (aggiornamento 2026-06-04): ogni nuovo modello frontier tende ad accompagnarsi a una nuova versione o a un nuovo benchmark verticale scelto per massimizzare il profilo di lancio, rendendo il confronto storico tra versioni successive di uno stesso benchmark (2.0 vs 2.1 vs 4.0) non sempre diretto. [Digest 2026-09-03](../../digest/2026/09/03.md)
+
+### 2026-12-11
+
+Jared Kaplan (Anthropic) interviene (4 dicembre) nel dibattito cross-lab su come misurare e limitare il ritmo di sviluppo frontier, rispondendo alla proposta del chief scientist di OpenAI Jakub Pachocki di usare la perdita di pretraining come base per "common limits" condivisi tra i lab. Kaplan mostra che, nonostante curve di loss di forma diversa tra Anthropic e OpenAI, i modelli di punta dei due lab restano entro circa 10 punti di AECI (Anthropic Epoch Capability Index, versione interna dell'Epoch Capabilities Index) l'uno dall'altro, e che un limite basato solo sulla loss avrebbe bloccato GPT-4.5 prima di o3 nonostante quest'ultimo segni un AECI piu' alto (149 contro 137) — evidenza che la loss di pretraining e' un proxy debole della capacita' complessiva, perche' non registra i guadagni prodotti dal reinforcement learning su larga scala. La proposta alternativa — combinare capacita' post-training (ECI/AECI), test di elusione dei monitor e grado di accelerazione dell'AI sulla propria ricerca, con "embedded evaluators" indipendenti — estende il tema della scheda sui limiti dei benchmark a singola metrica (vedi voci precedenti su Terminal-Bench e harness non dichiarato) al caso specifico delle metriche usate per governare, non solo misurare, il ritmo di sviluppo dei modelli frontier. [Digest 2026-12-11](../../digest/2026/12/11.md)

@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # AI Governance
@@ -244,3 +244,7 @@ Il caso Astra tracciato nell'aggiornamento del 13 agosto passa da cautela precau
 ### 2026-12-08
 
 Entrano in vigore nell'UE il 2 dicembre il divieto delle app "nudifier" (sistemi che generano immagini intime non consensuali o materiale pedopornografico, sanzioni fino a 35 milioni di euro o 7% del turnover globale) e la scadenza ridotta — da sei a tre mesi, introdotta dal Digital Omnibus del 29 giugno gia' tracciato in questa scheda — per gli obblighi di trasparenza e watermarking sui contenuti AI-generati dei sistemi gia' sul mercato prima del 2 agosto 2026. E' il primo caso in questa scheda di un divieto normativo europeo diretto su una categoria di output generativo specifica (immagini intime non consensuali) invece che su una soglia di rischio per sistema o per capacita' computazionale, e si affianca al divieto cinese sui companion antropomorfi (digest 16 luglio) come secondo esempio del 2026 di un regolatore che vieta per legge un'intera categoria funzionale di output AI invece di imporre solo requisiti di trasparenza o conformita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-11
+
+Anthropic aggiorna (10 dicembre) due valutazioni del proprio August Risk Report: il rischio catastrofico da misallineamento sale da "very low" a "low" (non per un incidente specifico, ma per la minore confidenza possibile sul modello di punta attuale, "Model 7", sostanzialmente piu' capace di quelli coperti ad agosto), e il rischio da automazione della R&S AI passa da "low" a "uncertain", legato principalmente all'assenza — dichiarata dalla stessa Anthropic — di una sicurezza sufficiente a impedire a un attore sofisticato di sottrarre i pesi dei modelli piu' capaci. La mitigazione principale e' operativa, non solo dichiarativa: il pretraining del prossimo modello frontier, il cui rinvio da novembre a gennaio era stato annunciato il 30 novembre da Dario Amodei, resta posticipato e prorogabile, affiancato da un periodo sperimentale di attesa di 14 giorni prima di usare un nuovo modello frontier per ricerca sulle capacita' e da cluster di calcolo a sicurezza rafforzata obbligatori per l'addestramento dei modelli piu' capaci. E' il primo caso in questa scheda in cui un lab frontier aggiorna pubblicamente, con cadenza infra-annuale e rating qualitativi espliciti, la propria valutazione di rischio sulla base della sola maggiore capacita' del modello di punta — non di un incidente — collegando esplicitamente la governance del rischio al pacing dello sviluppo. [Digest 2026-12-11](../../digest/2026/12/11.md)
