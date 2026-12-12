@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-12
 ---
 
 # AI Agent
@@ -288,3 +288,7 @@ Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8
 ### 2026-12-08
 
 Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance. OpenAI estende il 2 dicembre i propri agenti "Dots" — gia' limitati ai piani a pagamento piu' alti da settembre — a tutti gli utenti ChatGPT Plus, in rollout globale e attivi di default su ChatGPT Enterprise: con approvazione dell'utente possono compilare login salvati e, negli USA, completare checkout tramite ChatGPT Wallet, con una vista "Activity" per monitorare e interrompere i task. SpaceX unifica (30 novembre, missed coverage) i propri due prodotti di coding agent, Cursor (acquisita per $60 miliardi ad aprile) e Grok Build (lanciato maggio-luglio), sotto il solo brand Grok Build con Grok 4.5 come modello di default: un consolidamento diretto nel mercato dei coding agent dove competono anche Claude Code e Codex. F5 acquisisce per circa 700 milioni di dollari Zenity, startup che monitora quali agenti AI un'azienda usa o costruisce e blocca azioni fuori perimetro: e' il primo caso in questa scheda di un'acquisizione dedicata specificamente alla sicurezza/governance degli agenti come categoria di prodotto a se stante, distinta sia dai control plane di governance costruiti internamente dai vendor di modelli (Microsoft Agent 365) sia dai sistemi di scanning agentico di un singolo lab (MDASH): qui la governance degli agenti diventa un mercato di sicurezza indipendente in cui un vendor di infrastruttura di rete (F5) investe tramite M&A. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-12
+
+Due segnali sul fronte degli agenti. Perplexity porta Teammates (9 dicembre) in modalita' multiplayer: piu' persone e piu' agenti possono condividere lo stesso workspace in un Project o canale Slack, con permessi distinti tra chi puo' istruire l'agente e chi vede solo i progressi. E' la prima istanza in questa scheda del pattern "agente persistente" applicata alla collaborazione multi-utente su una singola istanza, invece che a istanze private per utente (il caso precedente, Teammates in research preview, digest 23 novembre, era gia' mono-utente). Ai2 rilascia MolmoWeb 2 (2 dicembre, missed coverage), famiglia open-weight (4B/9B/27B) di web agent visivi basati su Qwen3.5, con benchmark auto-riportati che indicano un margine minimo (0,5 punti su Odysseys) sopra Claude Opus 4.6 e un vantaggio piu' netto su Online-Mind2Web; i numeri sono self-reported e la baseline Claude usata non e' l'ultima disponibile. E' il primo caso in questa scheda di una famiglia di web/computer-use agent interamente open-weight con confronto diretto, anche se marginale, contro un modello Claude. [Digest 2026-12-12](../../digest/2026/12/12.md)

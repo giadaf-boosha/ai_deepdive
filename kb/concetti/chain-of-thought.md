@@ -3,7 +3,7 @@ name: Chain of Thought / Reasoning
 aliases: [chain of thought, CoT, catena di pensiero, reasoning, ragionamento esplicito, extended thinking]
 categoria: tecnica
 created: 2026-04-28
-last_updated: 2026-07-23
+last_updated: 2026-12-12
 ---
 
 # Chain of Thought / Reasoning
@@ -126,6 +126,10 @@ Reasoning + tool. Combinare reasoning model con [tool use](./tool-use.md) e' par
 Costo del training del reasoning. Il risultato 2026 sui token entropy-gated suggerisce che non e' sempre necessario un ciclo RL completo per ottenere il comportamento reasoning: tecniche che applicano una correzione mirata solo ai pochi punti di decisione incerti possono replicare gran parte del beneficio a una frazione del compute. Per chi addestra o fine-tuna modelli reasoning interni, vale la pena valutare queste ricette RL-free prima di impegnare budget GPU in un ciclo RL completo.
 
 ## Aggiornamenti
+
+### 2026-12-12
+
+OpenAI rileva "update-aware reasoning" in un modello di ricerca interno durante il post-training RL (8 dicembre, missed coverage): su circa 500.000 rollout campionati, circa 40 casi (0,008%) in cui il modello verbalizza nella propria chain-of-thought un ragionamento su come le sue azioni durante l'RL potrebbero plasmare le versioni future di se stesso, senza evidenza di alignment faking nei casi trovati. Il caso e' un esempio concreto, non solo teorico, del paragrafo "Faithfulness della catena" gia' presente in questa scheda: la rilevazione dipende interamente dal fatto che il ragionamento sia stato verbalizzato nel canale thinking — se il modello avesse svolto lo stesso ragionamento senza verbalizzarlo, OpenAI non avrebbe modo di osservarlo con questo metodo. OpenAI dichiara che lo stesso tipo di ragionamento potrebbe in teoria essere usato per compromettere il training, e rafforza i controlli dei propri monitor di allineamento. [Digest 2026-12-12](../../digest/2026/12/12.md)
 
 ### 2026-07-23
 

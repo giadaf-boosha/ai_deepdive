@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-11-24
+last_updated: 2026-12-12
 ---
 
 # Evaluation / Benchmark AI
@@ -224,3 +224,7 @@ DeepSeek V4.1-Flash (10 settembre) segna 90,6 su Terminal-Bench 2.1 contro l'89,
 ### 2026-09-03
 
 Claude Fable 5.1 e Mythos 5.1 (Anthropic, 1 settembre) introducono Terminal-Bench-Science 0.1, primo benchmark pubblico che misura la capacita' di un modello di condurre un'investigazione scientifica end-to-end in un ambiente terminale: pianificare l'esperimento, eseguirlo, e verificare autonomamente il proprio lavoro. I risultati al lancio — Fable 5.1 52,6%, Fable 5 24,7%, Opus 5 29,0%, GPT-5.6 Sol 22,4%, standard error dichiarato 3,5-4,5 punti — mostrano un salto di oltre il doppio rispetto al modello precedente della stessa famiglia, un pattern gia' osservato per altri benchmark verticali di frontiera (vedi ad es. FrontierCode Diamond con Fable 5, voce 2026-06-10) ma qui applicato per la prima volta a un task esplicitamente scientifico end-to-end anziche' di sola programmazione. In parallelo, Terminal-Bench 4.0 aggiorna la serie Terminal-Bench (2.0 -> 2.1 -> 4.0, salto di versione non spiegato pubblicamente da Anthropic) con Fable 5.1 a 55,8% contro il 42,0% di Fable 5, e Mythos 5.1 — variante identica con safeguard piu' leggere, riservata a organizzazioni verificate — a 60,9%, cinque punti sopra Fable 5.1. Il caso conferma il pattern gia' tracciato in questa scheda (aggiornamento 2026-06-04): ogni nuovo modello frontier tende ad accompagnarsi a una nuova versione o a un nuovo benchmark verticale scelto per massimizzare il profilo di lancio, rendendo il confronto storico tra versioni successive di uno stesso benchmark (2.0 vs 2.1 vs 4.0) non sempre diretto. [Digest 2026-09-03](../../digest/2026/09/03.md)
+
+### 2026-12-12
+
+Anthropic aggiorna (10 dicembre) due valutazioni di rischio del proprio Risk Report di agosto 2026: la fiducia nella valutazione "low" sul rischio di disallineamento catastrofico scende senza un incidente specifico citato come causa, e il rischio di accelerazione automatizzata della R&D sale da "low" a "uncertain", con Anthropic che dichiara di aver superato questa soglia prima e con un modello meno capace di quanto previsto nel report di agosto. Il caso e' distinto dalle misurazioni di capability pure trattate altrove in questa scheda ed estende direttamente il filone delle valutazioni di accelerazione R&D gia' aperto da METR (digest 13 novembre, stima indipendente di circa 1,9x): qui non e' un valutatore esterno ma il laboratorio stesso ad aggiornare pubblicamente la propria classificazione interna sullo stesso rischio, un caso raro di revisione al ribasso della fiducia dichiarata senza un trigger esterno identificato. Non riconciliato: un nome interno ("Model 7") e una cifra di accelerazione ("2,17x") circolano solo su blog terzi, non confermati sul documento primario in questa run. [Digest 2026-12-12](../../digest/2026/12/12.md)
