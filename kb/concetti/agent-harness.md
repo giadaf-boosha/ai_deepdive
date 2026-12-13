@@ -3,7 +3,7 @@ name: Agent harness
 aliases: [agent harness, harness, scaffolding agentico, agent runtime]
 categoria: infrastruttura
 created: 2026-04-28
-last_updated: 2026-10-03
+last_updated: 2026-12-13
 ---
 
 # Agent harness
@@ -139,6 +139,10 @@ Cost governance. In un harness multi-utente i costi possono esplodere. Un agent 
 Sicurezza dei tool. La superficie d'attacco principale di un harness e' nei tool che modificano stato: shell, send-mail, db-write, file-write. Best practice: separare tool read-only da tool write; richiedere conferma utente per i write su prima esecuzione di una sessione; permission model dichiarativo (es. allowlist di comandi shell, denylist di path). Per agenti che eseguono codice, il sandbox e' obbligatorio in qualunque deployment toccato da utenti finali; la documentazione Anthropic del 30 maggio 2026 mostra che la scelta del meccanismo dipende dal contesto di esecuzione (gVisor server-side, Seatbelt/Bubblewrap in locale, VM full-OS per ambienti desktop emulati). In ambito enterprise, separare il loop dall'esecuzione dei tool (self-hosted sandbox) e accedere ai sistemi interni via gateway outbound-only (MCP tunnel) e' il pattern di riferimento per non esporre il perimetro aziendale.
 
 ## Aggiornamenti
+
+### 2026-12-13
+
+Anthropic porta gli async tools in general availability nella Messages API e in public beta nei Claude Managed Agents (9 dicembre): un tool lento puo' segnalare che il proprio lavoro e' ancora in corso mentre Claude continua la conversazione o chiama altri tool, invece di bloccare il turno. Nella Messages API lo stato della chiamata resta in capo all'app del developer (l'API non salva nulla e non applica timeout); nei Managed Agents, abilitandola alla creazione della sessione, Claude e i suoi subagenti restano operativi mentre i tool girano in background. E' una nuova primitiva del loop runtime, distinta dalle Dynamic Workflows (che spostano l'orchestrazione di subagenti fuori dal context) e dai mods (che intervengono sul comportamento del loop): qui il loop resta a due livelli ma smette di essere sincrono rispetto all'esecuzione dei tool, un prerequisito per harness che integrano tool con latenza non deterministica (job batch, chiamate umane-in-the-loop, pipeline esterne lunghe). Richiede Claude Opus 4.8 o piu' recente. [Digest 2026-12-13](../../digest/2026/12/13.md)
 
 ### 2026-10-03
 
