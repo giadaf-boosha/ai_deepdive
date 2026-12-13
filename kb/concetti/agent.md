@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-13
 ---
 
 # AI Agent
@@ -122,6 +122,10 @@ Pattern di rollout. Il deployment di agenti in azienda segue tipicamente tre fas
 Telemetria distribuita. Un agente che fa 50 step distribuiti tra LLM, database, API esterne genera traccia complessa. Standardizzare con OpenTelemetry, attributi span dedicati (model.name, tool.name, tokens.input, tokens.output, cost.usd), correlation id per sessione utente e per task. Senza questi, il debugging di un fail in produzione consuma ore; con essi, minuti.
 
 ## Aggiornamenti
+
+### 2026-12-13
+
+Claude Duet esce dalla research preview e diventa disponibile senza waitlist in oltre 150 paesi per i piani Pro, Max, Ultra e Team (10 dicembre), girando di default su Claude Opus 5.5. E' il terzo caso documentato in questa scheda di agente ambient standalone — dopo Gemini Spark (I/O 2026) e Writer trigger event-based — ma e' il primo di un frontier lab a raggiungere disponibilita' generale multi-paese senza costo aggiuntivo sul piano esistente: Duet condivide l'allowance di Claude e Claude Code invece di richiedere un pool dedicato, confermando che per Anthropic l'agente ambient e' una capacita' del piano, non un prodotto a se'. La preview era partita il 21 ottobre: circa sette settimane dalla preview alla GA. [Digest 2026-12-13](../../digest/2026/12/13.md)
 
 ### 2026-11-24
 
