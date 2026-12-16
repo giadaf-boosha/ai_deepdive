@@ -3,7 +3,7 @@ name: Tool use / Function calling
 aliases: [tool use, function calling, tool calling, chiamata di funzione]
 categoria: tecnica
 created: 2026-04-28
-last_updated: 2026-07-03
+last_updated: 2026-12-16
 ---
 
 # Tool use / Function calling
@@ -156,6 +156,10 @@ Tool result truncation. Un tool che ritorna 100k token (es. cat di un file grand
 Scaling del numero di tool. Quando la libreria supera le decine di tool, iniettarli tutti upfront costa token e degrada la selezione. Il tool search tool inverte il default: le definizioni si scoprono on-demand. Anthropic riporta una riduzione fino all'85% dei token su grandi librerie e preservazione del 95% del context window, con accuracy che su Opus 4 sale dal 49% al 74% e su Opus 4.5 dal 79,5% all'88,1%. Per chi standardizza l'esposizione di tool tra piu' client, [MCP](./mcp.md) resta il livello sopra cui questi meccanismi si applicano.
 
 ## Aggiornamenti
+
+### 2026-12-16
+
+GitHub Copilot introduce il programmatic tool calling in public preview (10 dicembre): Copilot scrive ed esegue un breve script che incatena piu' chiamate di tool invece di fermarsi dopo ogni singolo passaggio, riducendo i round-trip verso il modello. La funzionalita' e' opt-in e disattiva di default su app Copilot, Copilot CLI, VS Code e Copilot SDK. E' lo stesso pattern "code as action" gia' documentato per il programmatic tool calling di Anthropic (sezione Esempi pratici, esempio 4): un secondo vendor adotta la stessa architettura — il modello orchestra le chiamate scrivendo codice invece di incatenare round-trip separati — confermando che la tendenza non e' specifica di un singolo provider. [Digest 2026-12-16](../../digest/2026/12/16.md)
 
 ### 2026-04-29
 

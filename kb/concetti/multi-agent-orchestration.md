@@ -3,7 +3,7 @@ name: Multi-agent orchestration
 aliases: [multi-agent, sistema multi-agente, orchestrazione di agenti, agent swarm, subagenti, sub-agent orchestration]
 categoria: paradigma
 created: 2026-06-01
-last_updated: 2026-09-12
+last_updated: 2026-12-16
 ---
 
 # Multi-agent orchestration
@@ -84,6 +84,10 @@ Eterogeneita' dei modelli. Se l'obiettivo e' affidabilita' (non solo throughput)
 Parallelismo non e' gratis. Il fan-out riduce la latenza percepita ma il costo in token e in chiamate scala linearmente con il numero di worker. Un benchmark valutato "senza cap al numero di chiamate o token" (come nel caveat dell'AI Co-Mathematician) non e' comparabile a parita' di costo con un sistema vincolato: nel valutare sistemi multi-agente, fissare il budget di inferenza e' parte della metodologia, non un dettaglio.
 
 ## Aggiornamenti
+
+### 2026-12-16
+
+Perplexity lancia Multiplayer Teammates (9-10 dicembre): piu' agenti AI "Teammates" e colleghi umani lavorano insieme nello stesso Project condiviso, modificando gli stessi file. I Teammates intervengono quando notano un gap nel lavoro altrui, si coordinano tra loro o con le persone, e taggano un umano quando serve una decisione — disponibile su web per gli utenti Max, abilitabile dagli admin a livello Enterprise. Rispetto ai pattern gia' tracciati in questa scheda (orchestrator-worker, swarm da NL, ensemble di modelli), questo e' il primo caso in cui la topologia multi-agente include esplicitamente umani come partecipanti di pari livello nello stesso spazio di lavoro condiviso, non come supervisori esterni al loop. [Digest 2026-12-16](../../digest/2026/12/16.md)
 
 ### 2026-09-12
 

@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-11-24
+last_updated: 2026-12-16
 ---
 
 # Evaluation / Benchmark AI
@@ -90,6 +90,10 @@ Per gli agenti il processo e' piu' complesso: lo stato esterno (database, browse
 - Xiong e Luo et al., "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery", 2026. https://arxiv.org/abs/2604.25256
 
 ## Aggiornamenti
+
+### 2026-12-16
+
+Meta FAIR pubblica Mini-Frontier-Lab (dicembre, preprint arXiv 2612.17333), benchmark open-source che misura se un agente AI puo' addestrare un LLM da zero: 29 task su pretraining, mid-training/SFT, RL, agenti, alignment e serving, ciascuno da 3 a 14 ore su 8 GPU H100/H200 senza accesso a internet, con grading contro un livello "Frontier" di riferimento. Il miglior performer e' Claude Code con Fable 5.2 (Anthropic): Frontier rate del 3,4% (2 run su 58) e Frontier score medio di circa il 40,4%; su tutti i run complessivi solo l'1,1% raggiunge la soglia Frontier — nessun modello Meta e' tra quelli testati, licenza MIT. Il benchmark e' rilevante per la sezione Varianti/approcci di questa scheda perche' sposta l'oggetto della valutazione dal modello che risolve un task al modello (o all'agente) che conduce l'intero ciclo di R&D di un altro modello: una categoria distinta sia dai benchmark di capability standard sia dalle valutazioni di R&D acceleration come quella di METR su Anthropic (aggiornamento 2026-11-13), perche' qui il task e' l'addestramento stesso, eseguito end-to-end e con risorse di calcolo vincolate e misurate (8 GPU, 3-14 ore), non la velocita' di un processo di ricerca gia' in corso. [Digest 2026-12-16](../../digest/2026/12/16.md)
 
 ### 2026-11-24
 

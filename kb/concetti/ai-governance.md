@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-08
+last_updated: 2026-12-16
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-16
+
+Entra in applicazione il 9 dicembre la direttiva europea riveduta sulla responsabilita' da prodotto (Regolamento 2024/2853), che include per la prima volta il software — AI standalone e cloud-based compresa — nella definizione di "prodotto": dalla data di applicazione il software rientra nella responsabilita' oggettiva di prodotto, mentre i sistemi immessi sul mercato prima di questa data restano sotto il vecchio regime del 1985 salvo modifica sostanziale successiva. E' un meccanismo distinto da tutti quelli gia' tracciati in questa scheda (export control, AI Act risk-based, responsible scaling policy dei lab): qui la leva regolatoria e' la responsabilita' civile per danno da prodotto difettoso, estesa per la prima volta al software AI invece che un regime di autorizzazione, certificazione o divieto ex ante. Il recepimento negli stati membri resta disomogeneo. [Digest 2026-12-16](../../digest/2026/12/16.md)
 
 ### 2026-11-10
 

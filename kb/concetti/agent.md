@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-08
+last_updated: 2026-12-16
 ---
 
 # AI Agent
@@ -122,6 +122,10 @@ Pattern di rollout. Il deployment di agenti in azienda segue tipicamente tre fas
 Telemetria distribuita. Un agente che fa 50 step distribuiti tra LLM, database, API esterne genera traccia complessa. Standardizzare con OpenTelemetry, attributi span dedicati (model.name, tool.name, tokens.input, tokens.output, cost.usd), correlation id per sessione utente e per task. Senza questi, il debugging di un fail in produzione consuma ore; con essi, minuti.
 
 ## Aggiornamenti
+
+### 2026-12-16
+
+OpenAI rilascia GPT-6.3 Astra (11 dicembre) con una "persistent mode" che sostiene un task ininterrottamente fino a 24 ore, oltre a percezione nativa di audio e video; il rollout copre ChatGPT e Codex su tutti i piani a pagamento, a prezzo API invariato rispetto a GPT-6.2 Astra. Il caso estende il filone long-horizon autonomous gia' tracciato in questa scheda (Codex Goal mode, Qwen3.7-Max, Claude Dynamic Workflows): la soglia delle 24 ore di esecuzione ininterrotta si consolida come riferimento competitivo tra i lab frontier, non piu' un caso isolato. OpenAI inasprisce contestualmente le restrizioni di default sulle richieste cybersecurity ad alto rischio, perche' il modello e' piu' efficace nel trasformare vulnerabilita' in exploit funzionanti — un segnale di governance minore che si affianca al gating per capacita' cyber critica gia' tracciato per GPT-6 Cyber e Gemini 4 Carbon (vedi `kb/concetti/ai-governance.md`, aggiornamento 2026-11-09). [Digest 2026-12-16](../../digest/2026/12/16.md)
 
 ### 2026-11-24
 
