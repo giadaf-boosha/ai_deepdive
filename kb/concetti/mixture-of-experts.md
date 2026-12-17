@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-08
+last_updated: 2026-12-17
 ---
 
 # Mixture of Experts
@@ -140,3 +140,7 @@ KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione 
 ### 2026-12-08
 
 Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia Qwen4 e primo caso in questa scheda di un MoE multimodale (testo, immagini, video) con finestra di contesto nativa a 1.048.576 token. La rete principale e' da circa 35 miliardi di parametri totali (56-57 miliardi includendo gli embedding per-layer secondo Hugging Face) con una quota attiva per token stimata tra 3 e 3,8 miliardi secondo le fonti — una discrepanza non riconciliata tra il post ufficiale Alibaba e la model card Hugging Face, diversa in natura dalle discrepanze di arrotondamento gia' viste per Raon-1 mini (digest 5 dicembre). Licenza Apache 2.0, pesi su Hugging Face e ModelScope, supporto day-0 in transformers, llama.cpp, vLLM, SGLang e MLX. Il dato rilevante per il filone MoE cinese gia' tracciato qui (Qwen3.8-Max, Qwen3.6-35B-A3B) e' che Qwen4-35B-A3B resta dietro a Qwen3.8-Flash-Next su alcuni benchmark agentic come Terminal-Bench secondo i soli dati vendor: la nuova generazione non sostituisce automaticamente la precedente su ogni asse di capacita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-17
+
+DeepSeek pubblica il 14 dicembre il checkpoint V4.1-Flash-1214, aggiornamento del MoE V4.1-Flash gia' tracciato in questa scheda orientato a compiti agentici lunghi e controllo autonomo del desktop ("computer use"), con licenza MIT. Il caso e' il primo in questa scheda in cui il conteggio dei parametri totali resta esplicitamente non riconciliato tra fonti secondarie (552 miliardi contro 763 miliardi), mentre i dati Nvidia su parametri attivi (8 miliardi in prefill, 16 in decode) descrivono una metrica diversa che non risolve la discrepanza — un promemoria che la notazione "totali-attivi" di questa scheda presuppone fonti concordanti sui totali, condizione qui non soddisfatta. [Digest 2026-12-17](../../digest/2026/12/17.md)

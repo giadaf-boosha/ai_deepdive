@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # AI Agent
@@ -122,6 +122,10 @@ Pattern di rollout. Il deployment di agenti in azienda segue tipicamente tre fas
 Telemetria distribuita. Un agente che fa 50 step distribuiti tra LLM, database, API esterne genera traccia complessa. Standardizzare con OpenTelemetry, attributi span dedicati (model.name, tool.name, tokens.input, tokens.output, cost.usd), correlation id per sessione utente e per task. Senza questi, il debugging di un fail in produzione consuma ore; con essi, minuti.
 
 ## Aggiornamenti
+
+### 2026-12-17
+
+Claude Duet (Anthropic) esce dalla waitlist il 10 dicembre e diventa attivo di default sui piani Team dal 17 dicembre, con possibilita' per gli admin di disattivarlo; restano esclusi EEA, UK e Svizzera. Duet e' un agente proattivo che monitora strumenti collegati (email, calendario) e porta avanti compiti senza richiesta esplicita dell'utente. Il caso estende a un nuovo tier di piano (Team, dopo Pro/Max/Ultra) il pattern "ambient agent" gia' tracciato in questa scheda per Claude Tag, Microsoft Agent 365/Autopilot e Writer: qui l'estensione e' orizzontale, allo stesso prodotto su una fascia di abbonamento piu' ampia, non un nuovo ambiente o una nuova identita'. [Digest 2026-12-17](../../digest/2026/12/17.md)
 
 ### 2026-12-16
 
