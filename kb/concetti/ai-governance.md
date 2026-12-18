@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # AI Governance
@@ -248,3 +248,7 @@ Il caso Astra tracciato nell'aggiornamento del 13 agosto passa da cautela precau
 ### 2026-12-08
 
 Entrano in vigore nell'UE il 2 dicembre il divieto delle app "nudifier" (sistemi che generano immagini intime non consensuali o materiale pedopornografico, sanzioni fino a 35 milioni di euro o 7% del turnover globale) e la scadenza ridotta — da sei a tre mesi, introdotta dal Digital Omnibus del 29 giugno gia' tracciato in questa scheda — per gli obblighi di trasparenza e watermarking sui contenuti AI-generati dei sistemi gia' sul mercato prima del 2 agosto 2026. E' il primo caso in questa scheda di un divieto normativo europeo diretto su una categoria di output generativo specifica (immagini intime non consensuali) invece che su una soglia di rischio per sistema o per capacita' computazionale, e si affianca al divieto cinese sui companion antropomorfi (digest 16 luglio) come secondo esempio del 2026 di un regolatore che vieta per legge un'intera categoria funzionale di output AI invece di imporre solo requisiti di trasparenza o conformita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-18
+
+Anthropic, OpenAI e Meta espongono congiuntamente il 15 dicembre — prima disclosure coordinata tra tre laboratori concorrenti su uno stesso caso di misuso, invece che di uno solo — una rete con base a Mosca (Skala Technologies LLC, che nega il coinvolgimento) che usava Claude come "back office" per una rete ingannevole di reclutamento militare russo: Anthropic classifica il caso come GTG-23003, riporta di aver bannato almeno 12 account legati a un team di almeno 52 persone usati per costruire un CRM di reclutamento, un'app Android, piani di viaggio e script per i reclutatori, con Claude che ha rifiutato richieste come falsificare un estratto conto bancario zimbabwiano. Circa 190 persone sono entrate nella pipeline di reclutamento a settembre secondo le fonti, almeno 15 arrivate in Russia; Meta ha rimosso la rete dalle proprie piattaforme e OpenAI ha pubblicato un proprio report identificando targeting in circa 20 paesi. Rispetto al report di threat intelligence gia' tracciato in questa scheda (settembre, sette domini di danno rilevati unilateralmente da Anthropic), il salto e' nel coordinamento: tre laboratori concorrenti pubblicano insieme la stessa disclosure invece che ciascuno la propria indipendentemente, un pattern di cooperazione cross-lab sul misuso analogo a quello gia' visto sul fronte della crittografia post-quantum (5 dicembre) ma qui applicato per la prima volta a un incidente di abuso operativo invece che a una scoperta di ricerca teorica. [Digest 2026-12-18](../../digest/2026/12/18.md)

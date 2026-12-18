@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-08
+last_updated: 2026-12-18
 ---
 
 # Mixture of Experts
@@ -140,3 +140,7 @@ KRAFTON (studio coreano noto per PUBG) pubblica il 25 novembre 2026 la versione 
 ### 2026-12-08
 
 Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia Qwen4 e primo caso in questa scheda di un MoE multimodale (testo, immagini, video) con finestra di contesto nativa a 1.048.576 token. La rete principale e' da circa 35 miliardi di parametri totali (56-57 miliardi includendo gli embedding per-layer secondo Hugging Face) con una quota attiva per token stimata tra 3 e 3,8 miliardi secondo le fonti — una discrepanza non riconciliata tra il post ufficiale Alibaba e la model card Hugging Face, diversa in natura dalle discrepanze di arrotondamento gia' viste per Raon-1 mini (digest 5 dicembre). Licenza Apache 2.0, pesi su Hugging Face e ModelScope, supporto day-0 in transformers, llama.cpp, vLLM, SGLang e MLX. Il dato rilevante per il filone MoE cinese gia' tracciato qui (Qwen3.8-Max, Qwen3.6-35B-A3B) e' che Qwen4-35B-A3B resta dietro a Qwen3.8-Flash-Next su alcuni benchmark agentic come Terminal-Bench secondo i soli dati vendor: la nuova generazione non sostituisce automaticamente la precedente su ogni asse di capacita'. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-18
+
+DeepSeek rilascia il 14 dicembre DeepSeek-V4.1-Flash-1214, aggiornamento open-weight (licenza MIT) di V4.1 Flash orientato ad agenti e computer use, con tool-calling parallelo per ridurre i round-trip nei task agentici. Terminal-Bench 4.1 sale da 39,2 a 61,1 punti rispetto alla build precedente (1017); su SWE-sweep (13,1) supera sia GPT-6.2 Sol (11,6) sia Claude Opus 5.5 (10,1), l'unico dei cinque benchmark pubblicati dove Flash e' in testa. Il modello e' addestrato congiuntamente su GPU Nvidia e chip Huawei Ascend 950DT, primo caso tracciato in questa scheda di un modello MoE cinese con training dichiarato su hardware misto Nvidia/domestico invece che su un singolo fornitore; le fonti divergono sul conteggio dei parametri (763 miliardi totali contro 552 miliardi di backbone con 8-16 miliardi attivi secondo un'altra fonte), da trattare come non riconciliato. [Digest 2026-12-18](../../digest/2026/12/18.md)

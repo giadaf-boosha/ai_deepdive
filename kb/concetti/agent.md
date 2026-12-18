@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # AI Agent
@@ -292,3 +292,7 @@ Sierra, gia' tracciato in questa scheda per il Series E di maggio ($950M a $15,8
 ### 2026-12-08
 
 Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance. OpenAI estende il 2 dicembre i propri agenti "Dots" — gia' limitati ai piani a pagamento piu' alti da settembre — a tutti gli utenti ChatGPT Plus, in rollout globale e attivi di default su ChatGPT Enterprise: con approvazione dell'utente possono compilare login salvati e, negli USA, completare checkout tramite ChatGPT Wallet, con una vista "Activity" per monitorare e interrompere i task. SpaceX unifica (30 novembre, missed coverage) i propri due prodotti di coding agent, Cursor (acquisita per $60 miliardi ad aprile) e Grok Build (lanciato maggio-luglio), sotto il solo brand Grok Build con Grok 4.5 come modello di default: un consolidamento diretto nel mercato dei coding agent dove competono anche Claude Code e Codex. F5 acquisisce per circa 700 milioni di dollari Zenity, startup che monitora quali agenti AI un'azienda usa o costruisce e blocca azioni fuori perimetro: e' il primo caso in questa scheda di un'acquisizione dedicata specificamente alla sicurezza/governance degli agenti come categoria di prodotto a se stante, distinta sia dai control plane di governance costruiti internamente dai vendor di modelli (Microsoft Agent 365) sia dai sistemi di scanning agentico di un singolo lab (MDASH): qui la governance degli agenti diventa un mercato di sicurezza indipendente in cui un vendor di infrastruttura di rete (F5) investe tramite M&A. [Digest 2026-12-08](../../digest/2026/12/08.md)
+
+### 2026-12-18
+
+Tre sviluppi distinti del 14-15 dicembre estendono filoni gia' tracciati in questa scheda. Google lancia il 14 dicembre un nuovo tab "Agent" nell'app Gemini consumer: un agente proattivo e continuo integrato con Gmail, Calendar, Drive e il web, capace di portare avanti task in background (incluse chiamate e ordini, al lancio solo dagli USA) e di produrre un rundown quotidiano personalizzato; la versione enterprise era gia' arrivata globalmente il 9 dicembre. Doppel, piattaforma di difesa da social engineering/phishing ora estesa alla protezione di agenti AI, chiude un Series D da 150 milioni di dollari a una valutazione di 1,25 miliardi (il doppio del Series C di novembre 2025): e' la seconda istanza in questa scheda, dopo l'acquisizione di Zenity da parte di F5 (3 dicembre), della sicurezza/governance degli agenti AI come mercato di investimento a se stante — qui tramite un round di funding invece che un'acquisizione. Viktor, "AI employee" che lavora dentro Slack, Teams ed email, chiude un Series B da 100 milioni di dollari a una valutazione di 2 miliardi (contro i 450 milioni del Series A di maggio) e lancia "Viktor Jobs": un'ulteriore istanza del pattern "agente persistente per lavoro continuativo" gia' tracciato qui per Perplexity Teammates e Sierra, applicato questa volta a un prodotto che si presenta esplicitamente come sostituto di un ruolo (employee), non solo come assistente. [Digest 2026-12-18](../../digest/2026/12/18.md)
