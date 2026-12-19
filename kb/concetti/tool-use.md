@@ -3,7 +3,7 @@ name: Tool use / Function calling
 aliases: [tool use, function calling, tool calling, chiamata di funzione]
 categoria: tecnica
 created: 2026-04-28
-last_updated: 2026-12-16
+last_updated: 2026-12-19
 ---
 
 # Tool use / Function calling
@@ -156,6 +156,10 @@ Tool result truncation. Un tool che ritorna 100k token (es. cat di un file grand
 Scaling del numero di tool. Quando la libreria supera le decine di tool, iniettarli tutti upfront costa token e degrada la selezione. Il tool search tool inverte il default: le definizioni si scoprono on-demand. Anthropic riporta una riduzione fino all'85% dei token su grandi librerie e preservazione del 95% del context window, con accuracy che su Opus 4 sale dal 49% al 74% e su Opus 4.5 dal 79,5% all'88,1%. Per chi standardizza l'esposizione di tool tra piu' client, [MCP](./mcp.md) resta il livello sopra cui questi meccanismi si applicano.
 
 ## Aggiornamenti
+
+### 2026-12-19
+
+NVIDIA rilascia Nemotron 3.5 Decision, modello open-weight da 8,5 miliardi di parametri specializzato nella scelta tra opzioni predefinite invece della generazione di testo libero, pensato esplicitamente per routing, tool-selection e guardrail negli agenti (15 dicembre). E' un caso distinto rispetto al tool use generalista gia' tracciato in questa scheda: invece di un LLM general-purpose che decide quale tool chiamare come sottoprodotto del proprio ragionamento, NVIDIA propone un modello dedicato e piu' piccolo solo per quella decisione, con un punteggio dichiarato di 66 sull'Artificial Analysis Decision Index v2.1 e una latenza mediana di circa 18 ms. NVIDIA chiarisce che la probabilita' restituita dal modello non e' calibrata come probabilita' di correttezza e che il modello integra, non sostituisce, guardrail dedicati — distinzione rilevante per chi lo userebbe come classificatore di routing invece che come validatore di sicurezza. [Digest 2026-12-19](../../digest/2026/12/19.md)
 
 ### 2026-12-16
 
