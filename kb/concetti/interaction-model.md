@@ -3,7 +3,7 @@ name: Interaction Model
 aliases: [interaction model, full-duplex AI, modello di interazione, full-duplex model]
 categoria: architettura
 created: 2026-05-13
-last_updated: 2026-06-01
+last_updated: 2026-12-19
 ---
 
 # Interaction Model
@@ -96,3 +96,7 @@ Mese ricco di sviluppi sostanziali sul tema full-duplex, su tre fronti distinti.
 3. **Conferma fonti primarie.** Verificato via WebSearch lo stato di TML-Interaction-Small (research preview ancora ristretta, co-fondatrice Lilian Weng oltre a Mira Murati, addestramento full-duplex nativo senza VAD esterno) e l'esistenza del paper multi-stream. Nessuna revisione dei numeri di benchmark: i dati FD-bench/TimeSpeak/CueSpeak/latenza restano quelli del lancio.
 
 Oltre all'aggiunta dei due sviluppi, la scheda e' stata migliorata in chiarezza: esplicitata la distinzione tra full-duplex nativo (TML) e orchestrazione realtime sopra stack tradizionali (Sesame, API realtime), aggiunto un commento sull'interpretazione del distacco su TimeSpeak/CueSpeak, e una nota sullo stato di maturita' nella sezione "quando usarlo / quando no".
+
+### 2026-12-19
+
+Anthropic lancia in beta le conversazioni vocali in Claude Code su web e desktop (15 dicembre), attive su piani Pro, Max, Ultra e Team sia in sessioni cloud sia locali, ma non ancora da terminale, estensione VS Code o app mobile. E' un caso di orchestrazione realtime sopra uno stack vocale applicato a un harness di coding agentico, non un interaction model full-duplex nativo nel senso TML: la funzione e' distinta dalla dictation da terminale di marzo 2026 (`/voice`), che restava testo-in-testo-out, e si colloca nello stesso genere di deployment commerciale gia' tracciato per Sesame (orchestrazione vocale sopra un agente, non architettura addestrata da zero per la simultaneita'). [Digest 2026-12-19](../../digest/2026/12/19.md)
