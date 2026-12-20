@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-18
+last_updated: 2026-12-20
 ---
 
 # Mixture of Experts
@@ -80,6 +80,10 @@ Quando un denso e' la scelta migliore. Per deployment su singola GPU, su edge o 
 Combinare gli assi di efficienza. MoE (sparsita' tra expert), quantizzazione (precisione ridotta dei pesi) e adaptive per-token compute (budget variabile) sono assi ortogonali e cumulabili. Un sistema di serving maturo li combina: un MoE quantizzato ad AWQ 4-bit con allocazione adattiva del compute per token e' lo stato dell'arte dell'ottimizzazione dell'inferenza nel 2026.
 
 ## Aggiornamenti
+
+### 2026-12-20
+
+Mistral rilascia il 17 dicembre, in preview open-weight, Mistral 5 Flash (422 miliardi di parametri totali, 24 miliardi attivi) e Mistral 5 Nano (95 miliardi totali, 7 miliardi attivi), entrambi con finestra di contesto a 1 milione di token. Flash diventa il modello open-weight con le migliori prestazioni sviluppato fuori dalla Cina sull'Artificial Analysis Intelligence Index (40 punti in configurazione a sforzo massimo, contro il 40,4 dichiarato da Mistral — discrepanza minore non riconciliata). E' il primo caso tracciato in questa scheda in cui un modello MoE occidentale non statunitense ne' cinese raggiunge la vetta indipendente dell'open-weight non-China, un segmento finora dominato nei casi qui tracciati da laboratori cinesi (Qwen, Kimi, GLM, DeepSeek) e da Thinking Machines Lab (Inkling, USA). [Digest 2026-12-20](../../digest/2026/12/20.md)
 
 ### 2026-08-15
 
