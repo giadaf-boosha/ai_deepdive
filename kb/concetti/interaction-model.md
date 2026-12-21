@@ -3,7 +3,7 @@ name: Interaction Model
 aliases: [interaction model, full-duplex AI, modello di interazione, full-duplex model]
 categoria: architettura
 created: 2026-05-13
-last_updated: 2026-06-01
+last_updated: 2026-12-21
 ---
 
 # Interaction Model
@@ -96,3 +96,7 @@ Mese ricco di sviluppi sostanziali sul tema full-duplex, su tre fronti distinti.
 3. **Conferma fonti primarie.** Verificato via WebSearch lo stato di TML-Interaction-Small (research preview ancora ristretta, co-fondatrice Lilian Weng oltre a Mira Murati, addestramento full-duplex nativo senza VAD esterno) e l'esistenza del paper multi-stream. Nessuna revisione dei numeri di benchmark: i dati FD-bench/TimeSpeak/CueSpeak/latenza restano quelli del lancio.
 
 Oltre all'aggiunta dei due sviluppi, la scheda e' stata migliorata in chiarezza: esplicitata la distinzione tra full-duplex nativo (TML) e orchestrazione realtime sopra stack tradizionali (Sesame, API realtime), aggiunto un commento sull'interpretazione del distacco su TimeSpeak/CueSpeak, e una nota sullo stato di maturita' nella sezione "quando usarlo / quando no".
+
+### 2026-12-21
+
+OpenAI rilascia il 18 dicembre GPT-Live-1.2, che porta la percezione video in tempo reale (fotocamera o schermo condiviso del telefono) dentro ChatGPT oltre che via API, con accesso full-duplex per costruire agenti che sentono, parlano e vedono nella stessa conversazione. E' il primo caso tracciato in questa scheda in cui OpenAI porta un modello della famiglia "interaction model" oltre l'audio puro fino alla percezione video sincrona in produzione di massa, invece che in research preview come TML-Interaction-Small; OpenAI stessa segnala pero' limiti concreti — il riconoscimento video puo' perdere movimenti rapidi, leggere male testo piccolo o dichiarare completato un passaggio in realta' saltato — a differenza dei benchmark controllati (FD-bench, TimeSpeak, CueSpeak) con cui il filone era stato misurato finora. I benchmark citati nel lancio sono autoriportati da OpenAI, senza verifica indipendente in questa run. [Digest 2026-12-21](../../digest/2026/12/21.md)

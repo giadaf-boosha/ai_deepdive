@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
 
 # Mixture of Experts
@@ -144,3 +144,7 @@ Alibaba apre il 4 dicembre i pesi di Qwen4-35B-A3B, primo modello della famiglia
 ### 2026-12-18
 
 DeepSeek rilascia il 14 dicembre DeepSeek-V4.1-Flash-1214, aggiornamento open-weight (licenza MIT) di V4.1 Flash orientato ad agenti e computer use, con tool-calling parallelo per ridurre i round-trip nei task agentici. Terminal-Bench 4.1 sale da 39,2 a 61,1 punti rispetto alla build precedente (1017); su SWE-sweep (13,1) supera sia GPT-6.2 Sol (11,6) sia Claude Opus 5.5 (10,1), l'unico dei cinque benchmark pubblicati dove Flash e' in testa. Il modello e' addestrato congiuntamente su GPU Nvidia e chip Huawei Ascend 950DT, primo caso tracciato in questa scheda di un modello MoE cinese con training dichiarato su hardware misto Nvidia/domestico invece che su un singolo fornitore; le fonti divergono sul conteggio dei parametri (763 miliardi totali contro 552 miliardi di backbone con 8-16 miliardi attivi secondo un'altra fonte), da trattare come non riconciliato. [Digest 2026-12-18](../../digest/2026/12/18.md)
+
+### 2026-12-21
+
+Mistral AI apre il 17 dicembre la famiglia Mistral 5 con Nano e Flash, primi modelli addestrati congiuntamente con Nvidia nella cosiddetta Nemotron Coalition — primo caso in questa scheda di un laboratorio europeo che co-addestra un MoE con il proprio fornitore di GPU invece di limitarsi a comprarne l'hardware. Nano e' un modello sparso da 95 miliardi di parametri totali con circa 7 miliardi attivi (ratio 1:13-14), pensato per girare su una singola GPU; Flash segna 40,4 punti sull'Artificial Analysis Intelligence Index contro 35,7 di Nano. A differenza degli altri casi tracciati qui, le fonti non concordano nemmeno sul fatto che i pesi siano aperti: alcune riportano upload su Hugging Face, altre descrivono Nano come modello chiuso senza download pubblico — da trattare come non riconciliato finche' non emerge una conferma univoca sul model repository ufficiale Mistral. [Digest 2026-12-21](../../digest/2026/12/21.md)
