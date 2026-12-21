@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 ---
 
 # AI Governance
@@ -252,3 +252,7 @@ Entrano in vigore nell'UE il 2 dicembre il divieto delle app "nudifier" (sistemi
 ### 2026-12-18
 
 Anthropic, OpenAI e Meta espongono congiuntamente il 15 dicembre — prima disclosure coordinata tra tre laboratori concorrenti su uno stesso caso di misuso, invece che di uno solo — una rete con base a Mosca (Skala Technologies LLC, che nega il coinvolgimento) che usava Claude come "back office" per una rete ingannevole di reclutamento militare russo: Anthropic classifica il caso come GTG-23003, riporta di aver bannato almeno 12 account legati a un team di almeno 52 persone usati per costruire un CRM di reclutamento, un'app Android, piani di viaggio e script per i reclutatori, con Claude che ha rifiutato richieste come falsificare un estratto conto bancario zimbabwiano. Circa 190 persone sono entrate nella pipeline di reclutamento a settembre secondo le fonti, almeno 15 arrivate in Russia; Meta ha rimosso la rete dalle proprie piattaforme e OpenAI ha pubblicato un proprio report identificando targeting in circa 20 paesi. Rispetto al report di threat intelligence gia' tracciato in questa scheda (settembre, sette domini di danno rilevati unilateralmente da Anthropic), il salto e' nel coordinamento: tre laboratori concorrenti pubblicano insieme la stessa disclosure invece che ciascuno la propria indipendentemente, un pattern di cooperazione cross-lab sul misuso analogo a quello gia' visto sul fronte della crittografia post-quantum (5 dicembre) ma qui applicato per la prima volta a un incidente di abuso operativo invece che a una scoperta di ricerca teorica. [Digest 2026-12-18](../../digest/2026/12/18.md)
+
+### 2026-12-21
+
+Google chiude il 16 dicembre con la FTC un accordo da 1 miliardo di dollari — multa record per violazione del COPPA — impegnandosi a lasciare a scuole e famiglie la possibilita' di disattivare AI Overviews, AI Mode e Lens nella Ricerca. La FTC sostiene che Google avesse attivato di default il chatbot Gemini per minori di 13 anni senza consenso dei genitori; l'accordo impone un programma di compliance con obblighi di supervisione validi cinque anni e deve ancora ricevere l'approvazione del tribunale, Google non ammette responsabilita'. E' il primo caso in questa scheda di una sanzione pecuniaria diretta — non solo un divieto normativo (companion antropomorfi in Cina, luglio; nudifier nell'UE, dicembre) o un framework di autoregolamentazione proposto dai lab (Hassabis, Amodei) — imposta a un singolo prodotto AI consumer per violazione di una legge esistente sulla privacy dei minori, invece che di una legge AI-specifica. [Digest 2026-12-21](../../digest/2026/12/21.md)
