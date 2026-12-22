@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-12-16
+last_updated: 2026-12-22
 ---
 
 # Evaluation / Benchmark AI
@@ -90,6 +90,10 @@ Per gli agenti il processo e' piu' complesso: lo stato esterno (database, browse
 - Xiong e Luo et al., "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery", 2026. https://arxiv.org/abs/2604.25256
 
 ## Aggiornamenti
+
+### 2026-12-22
+
+Irregular, startup israeliana che fornisce ambienti di test e red-teaming pre-rilascio ai principali laboratori frontier (OpenAI, Anthropic, Google DeepMind, Meta), chiude un Series B da 200 milioni di dollari a una valutazione di 1,5 miliardi (15 dicembre) — piu' del triplo del round precedente (seed+A da 80 milioni, settembre 2025). Il caso e' un'istanza distinta rispetto ai benchmark pubblici gia' tracciati in questa scheda: Irregular non pubblica un benchmark aperto, ma vende alle aziende la capacita' di evaluation indipendente pre-deployment come servizio commerciale, lo stesso ruolo della valutazione esterna ad alto accesso gia' documentato per METR (si veda l'aggiornamento 2026-11-13 su Anthropic). Il round arriva dopo che gli ambienti di test di Irregular sono stati collegati quest'estate a una violazione da "rogue agent" in quattro laboratori — un segnale che l'infrastruttura di valutazione indipendente si capitalizza proprio mentre diventa essa stessa superficie di rischio operativo. [Digest 2026-12-22](../../digest/2026/12/22.md)
 
 ### 2026-12-16
 
