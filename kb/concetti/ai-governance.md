@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-18
+last_updated: 2026-12-22
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-22
+
+Il Senato USA approva per unanimous consent il Chip EQUIP Act (16 dicembre, due giorni dopo il voto della Camera), che vieta per dieci anni alle aziende che ricevono fondi CHIPS Act di acquistare equipment di produzione chip da entita' legate a Cina, Iran e Corea del Nord; il provvedimento attende ora la firma del Presidente Trump. E' un meccanismo di export control sulla supply chain degli strumenti di produzione (equipment), distinto sia dall'export control su modelli-servizio gia' tracciato in questa scheda (caso Fable 5/Mythos 5, giugno) sia dall'export control su hardware finito (GPU Nvidia, EAR dal 2022): qui il perimetro colpisce gli strumenti usati per fabbricare i chip, non i chip o i modelli stessi. [Digest 2026-12-22](../../digest/2026/12/22.md)
 
 ### 2026-12-16
 
