@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-18
+last_updated: 2026-12-23
 ---
 
 # Mixture of Experts
@@ -80,6 +80,10 @@ Quando un denso e' la scelta migliore. Per deployment su singola GPU, su edge o 
 Combinare gli assi di efficienza. MoE (sparsita' tra expert), quantizzazione (precisione ridotta dei pesi) e adaptive per-token compute (budget variabile) sono assi ortogonali e cumulabili. Un sistema di serving maturo li combina: un MoE quantizzato ad AWQ 4-bit con allocazione adattiva del compute per token e' lo stato dell'arte dell'ottimizzazione dell'inferenza nel 2026.
 
 ## Aggiornamenti
+
+### 2026-12-23
+
+Mistral rilascia il 17 dicembre in public preview Mistral 5 Flash (422B totali, circa 24,1B attivi) e Mistral 5 Nano (95B totali, circa 6,7B attivi), entrambi MoE open-weight con finestra di contesto dichiarata a 1 milione di token — in linea con la tendenza gia' tracciata qui verso contesto nativo esteso sui modelli MoE recenti (Qwen4-35B-A3B, LongCat-2.0, Kimi K3). E' il primo caso in questa scheda in cui Mistral entra nella fascia MoE open-weight a contesto milionario gia' occupata dai laboratori cinesi; la licenza ("Mistral Ecosystem Open Weight License" secondo la documentazione ufficiale) include secondo fonti secondarie non pienamente verificate una possibile clausola che limiterebbe l'hosting su larga scala per aziende sopra 1 miliardo di dollari di fatturato, un dettaglio distinto dalle licenze permissive semplici (MIT, Apache 2.0) viste finora per i modelli cinesi comparabili. [Digest 2026-12-23](../../digest/2026/12/23.md)
 
 ### 2026-08-15
 

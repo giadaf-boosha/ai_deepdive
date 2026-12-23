@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-18
+last_updated: 2026-12-23
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-23
+
+FTC e DOJ pubblicano il 17 dicembre una policy statement congiunta che qualifica i "reverse acquihire" nel settore AI — una licenza tecnologica non esclusiva abbinata all'assunzione di dipendenti chiave e a waiver su trade secret — come deal potenzialmente soggetti a notifica antitrust obbligatoria sotto l'HSR Act quando superano le soglie di legge, con obbligo di revisione di 30 giorni e rischio di azione legale in caso di mancata notifica (un caso riguardante una societa' di "super-intelligence" e' stato notificato solo dopo che lo staff FTC ha minacciato ricorso). E' un meccanismo di governance distinto da tutti quelli gia' tracciati in questa scheda (export control, AI Act risk-based, responsabilita' di prodotto, responsible scaling policy dei lab): qui la leva regolatoria e' l'enforcement antitrust ex post su una specifica struttura di deal — licensing-piu'-hiring — usata dai laboratori AI per assorbire team e tecnologia senza una fusione formale, con l'accordo Microsoft-Inflection AI del 2024 citato dalla stampa come precedente del fenomeno. [Digest 2026-12-23](../../digest/2026/12/23.md)
 
 ### 2026-12-16
 
