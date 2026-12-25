@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-18
+last_updated: 2026-12-20
 ---
 
 # AI Agent
@@ -122,6 +122,10 @@ Pattern di rollout. Il deployment di agenti in azienda segue tipicamente tre fas
 Telemetria distribuita. Un agente che fa 50 step distribuiti tra LLM, database, API esterne genera traccia complessa. Standardizzare con OpenTelemetry, attributi span dedicati (model.name, tool.name, tokens.input, tokens.output, cost.usd), correlation id per sessione utente e per task. Senza questi, il debugging di un fail in produzione consuma ore; con essi, minuti.
 
 ## Aggiornamenti
+
+### 2026-12-20
+
+Due lanci distinti del 14 e 17 dicembre estendono varianti gia' tracciate in questa scheda. OpenAI lancia Skydive (14 dicembre): modalita' di computer-use vocale per ChatGPT su Mac, basata su GPT-6.1 Terra, che invece di ragionare su screenshot singoli processa un flusso video continuo del desktop mentre esegue istruzioni vocali o testuali — una variante del pattern "computer-use / browser agent" gia' in tabella, qui con percezione continua invece che a scatti. Perplexity lancia Perplexity for Engineering (17 dicembre): coding agent per app Mac e CLI che opera su macchine locali, remote e cloud mantenendo lo storico del task anche cambiando modello frontier sottostante — un'ulteriore istanza del pattern "coding agent" gia' tracciato per Claude Code, Cursor, Codex e Grok Build, qui con l'enfasi specifica sulla portabilita' tra ambienti di esecuzione e sulla selezione del modello come parametro esposto all'utente invece che fissato dal prodotto. [Digest 2026-12-20](../../digest/2026/12/20.md)
 
 ### 2026-12-16
 
