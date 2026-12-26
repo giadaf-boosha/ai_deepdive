@@ -3,7 +3,7 @@ name: AI Agent
 aliases: [agent, AI agent, agente autonomo, autonomous agent]
 categoria: paradigma
 created: 2026-04-28
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # AI Agent
@@ -296,3 +296,7 @@ Tre segnali convergenti sul fronte dei prodotti agentici e della loro governance
 ### 2026-12-18
 
 Tre sviluppi distinti del 14-15 dicembre estendono filoni gia' tracciati in questa scheda. Google lancia il 14 dicembre un nuovo tab "Agent" nell'app Gemini consumer: un agente proattivo e continuo integrato con Gmail, Calendar, Drive e il web, capace di portare avanti task in background (incluse chiamate e ordini, al lancio solo dagli USA) e di produrre un rundown quotidiano personalizzato; la versione enterprise era gia' arrivata globalmente il 9 dicembre. Doppel, piattaforma di difesa da social engineering/phishing ora estesa alla protezione di agenti AI, chiude un Series D da 150 milioni di dollari a una valutazione di 1,25 miliardi (il doppio del Series C di novembre 2025): e' la seconda istanza in questa scheda, dopo l'acquisizione di Zenity da parte di F5 (3 dicembre), della sicurezza/governance degli agenti AI come mercato di investimento a se stante — qui tramite un round di funding invece che un'acquisizione. Viktor, "AI employee" che lavora dentro Slack, Teams ed email, chiude un Series B da 100 milioni di dollari a una valutazione di 2 miliardi (contro i 450 milioni del Series A di maggio) e lancia "Viktor Jobs": un'ulteriore istanza del pattern "agente persistente per lavoro continuativo" gia' tracciato qui per Perplexity Teammates e Sierra, applicato questa volta a un prodotto che si presenta esplicitamente come sostituto di un ruolo (employee), non solo come assistente. [Digest 2026-12-18](../../digest/2026/12/18.md)
+
+### 2026-12-26
+
+OpenAI estende il 22 dicembre gli agenti "Dots" di ChatGPT con una funzione di note e action item per le riunioni su macOS, disponibile per i piani Business ed Enterprise: con il consenso di tutti i partecipanti, il dot ascolta l'audio di sistema senza comparire come partecipante nella call, produce trascrizione e note salvate in ChatGPT Space e permette una chat privata durante la riunione. Il caso estende il filone Dots gia' tracciato in questa scheda per l'estensione a tutti gli utenti ChatGPT Plus del 2 dicembre, qui con il primo caso di un agente Dots che interviene su un canale sincrono (audio di una riunione dal vivo) invece che su task asincroni in background. [Digest 2026-12-26](../../digest/2026/12/26.md)
