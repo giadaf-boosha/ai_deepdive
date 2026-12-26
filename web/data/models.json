@@ -1,39 +1,26 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-11-29",
     "generatedBy": "Claude Code Routine — ai-deepdive-weekly-radar",
     "sourcesChecked": [
-      "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-      "https://platform.claude.com/docs/en/models/fable-5-1/overview",
-      "https://www.anthropic.com/claude-opus-5-5",
-      "https://www.anthropic.com/news/claude-duet",
-      "https://code.claude.com/docs/en/changelog",
-      "https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing",
-      "https://openai.com/index/gpt-6-astra/",
-      "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-      "https://community.openai.com/t/introducing-gpt-6-astra-the-most-intelligent-and-aligned-model-in-the-world/1394703",
-      "https://www.ghacks.net/2026/10/27/openai-launches-gpt-6-1-terra-with-api-pricing-50-lower-than-gpt-5-6-terra/",
-      "https://openai.com/index/introducing-images-2-6/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "https://platform.claude.com/docs/en/models/overview",
+      "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "https://www.anthropic.com/news",
+      "https://support.claude.com/en/articles/12138966-release-notes",
+      "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
       "https://ai.google.dev/gemini-api/docs/pricing",
-      "https://x.ai/news/grok-4-7",
-      "https://github.blog/changelog/2026-09-21-grok-4-7-is-now-available-in-github-copilot/",
-      "https://x.ai/news/grok-voice-3",
+      "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+      "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/",
+      "https://www.eweek.com/news/alibaba-qwen4-max-features-pricing/",
+      "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+      "https://news.adobe.com/news/2026/11/adobe-firefly-expands",
+      "https://elevenlabs.io/blog/scribe-v3",
+      "https://docs.x.ai/release-notes",
       "https://api-docs.deepseek.com/updates/",
-      "https://api-docs.deepseek.com/news/news261017/",
-      "https://www.kimi.com/en/blog/kimi-k3-1-pro",
-      "https://platform.moonshot.ai/",
-      "https://docs.z.ai/guides/overview/pricing",
-      "https://research.meta.ai/",
-      "https://mistral.ai/news/mistral-large-4/",
-      "https://docs.mistral.ai/models/mistral-large-4-0",
-      "https://www.neowin.net/news/openai-to-shut-down-sora-app-and-apis-as-it-shifts-focus-to-coding-ai/",
-      "https://cursor.com/changelog",
-      "https://elevenlabs.io/blog/eleven-v4",
-      "https://arena.ai/leaderboard/text",
-      "https://artificialanalysis.ai/"
+      "https://arena.ai/leaderboard/text"
     ],
-    "nextScheduledUpdate": "2026-11-15T08:00:00+01:00",
+    "nextScheduledUpdate": "2026-12-06T08:00:00+01:00",
     "benchmarkLinks": [
       {
         "name": "Hugging Face — LLM Leaderboard",
@@ -49,12 +36,12 @@
     {
       "id": "claude",
       "provider": "Anthropic",
-      "name": "Claude Fable 5.1",
-      "releaseDate": "2026-09-01",
-      "tagline": "Flagship Anthropic aggiornato (1 set 2026): stesso prezzo di Fable 5 ($10/$50 per 1M), cache-read tagliato del 75% a $0.25/M; 1M context/128K output invariati. Affiancato da Claude Opus 5.5 (22 set 2026, $4/$20, ora default raccomandato per la maggior parte dei workload), Claude Sonnet 5.5 (28 set 2026, $2/$10, 30%+ piu' rapido) e Claude Haiku 5.5 (7 ott 2026, da $0.10/$0.50 su prompt fino a 100K).",
+      "name": "Claude Fable 5.2",
+      "releaseDate": "2026-11-09",
+      "tagline": "Flagship Anthropic aggiornato (9 nov 2026): prezzo tagliato a $8/$40 per 1M (da $10/$50 di Fable 5.1), con fast mode opzionale a $16/$80 (fino a 2,5x piu' rapida). Affiancato da Claude Mythos 5.2 (stesso modello sottostante, safeguard cyber/bio rafforzati, riservato a organizzazioni verificate). Claude Opus 5.5 ($4/$20, 22 set 2026) resta il default raccomandato per la maggior parte dei workload.",
       "contextWindow": "1M token · 128K output",
-      "apiInputPer1M": 10,
-      "apiOutputPer1M": 50,
+      "apiInputPer1M": 8,
+      "apiOutputPer1M": 40,
       "supportsImages": true,
       "supportsVideo": false,
       "supportsCode": true,
@@ -70,16 +57,16 @@
       "dataResidency": "US; opzioni regionali via AWS Bedrock, Google Vertex AI e Microsoft Foundry",
       "trainingPolicy": "Nessun training sui dati di API e prodotti commerciali per default",
       "strengths": [
-        "Terminal-Bench 4.0 55.8%: miglior punteggio Anthropic sul nuovo benchmark agentico da terminale",
-        "OSWorld 2.0 77.9% (partial) / 41.7% (strict): computer use sulla nuova versione del benchmark",
-        "Humanity's Last Exam (con tool) 65.0%, AutomationBench 31.4%, CursorBench 3.2.0 73.4%",
-        "1M context, 128K output; cache-read a $0.25/M (-75%); Claude Opus 5.5 ($4/$20, 22 set 2026) offre prestazioni vicine a Fable 5.1 per la maggior parte dei workload a meno di meta' prezzo"
+        "Prezzo tagliato a $8/$40 per 1M (da $10/$50 di Fable 5.1), output fino al 30% piu' rapido",
+        "Guadagni netti su benchmark proprietari Anthropic vs Fable 5.1: FrontierSWE v2 69.9% (da 56.3%), OSWorld 2.1 89.3% partial (da 83.5%), AutomationBench 51.4% (da 31.4%), Humanity's Last Exam con tool 74.2% (da 65.6%)",
+        "Fino al 55% in meno di blocchi safeguard non necessari (-60% su cybersecurity, -40% su biologia) secondo i dati di lancio Anthropic",
+        "1M context, 128K output; fast mode opzionale (2,5x piu' rapida) a $16/$80 su Claude Code/Platform/Google Cloud/Microsoft Foundry"
       ],
       "weaknesses": [
-        "Prezzo API $10/$50 per 1M invariato, il piu' alto tra i modelli monitorati",
-        "Anthropic non riporta piu' SWE-Bench Pro, OSWorld (versione precedente) e GPQA Diamond per questa generazione: confronto diretto con i punteggi pubblicati dai concorrenti su questi benchmark non piu' possibile",
+        "Anthropic non riporta SWE-Bench Pro, OSWorld nella versione precedente (2.0) o GPQA Diamond per questa generazione: confronto diretto con i punteggi dei concorrenti su questi benchmark resta impossibile",
+        "I nuovi benchmark (FrontierCode 2.0, FrontierSWE v2, AutomationBench, ecc.) sono proprietari Anthropic: non comparabili 1:1 con gli score di terze parti",
         "Nessun input video",
-        "Claude Opus 5.5 e' ora il default raccomandato per la maggior parte dei task, lasciando Fable 5.1 conveniente solo per reasoning/long-horizon particolarmente esigenti"
+        "Claude Opus 5.5 resta il default raccomandato per la maggior parte dei task, lasciando Fable 5.2 conveniente soprattutto per reasoning/long-horizon particolarmente esigenti"
       ],
       "bestFor": [
         "Coding agentico e refactoring su larga scala",
@@ -87,19 +74,19 @@
         "Analisi di documenti e immagini con context da 1M token",
         "Reasoning long-horizon estremo (altrimenti preferire Opus 5.5)"
       ],
-      "verdict": "Claude Fable 5.1 (1 set 2026): stesso prezzo di Fable 5 ($10/$50), nuovi benchmark Terminal-Bench 4.0 (55.8%) e OSWorld 2.0 (77.9% partial); SWE-Bench Pro e GPQA Diamond non piu' riportati da Anthropic per questa generazione. Claude Opus 5.5 (22 set 2026, $4/$20) e' ora il default raccomandato per la maggior parte dei workload.",
+      "verdict": "Claude Fable 5.2 (9 nov 2026): prezzo tagliato a $8/$40 per 1M (da $10/$50 di Fable 5.1), fast mode opzionale a $16/$80, guadagni netti su benchmark proprietari Anthropic (FrontierSWE v2, OSWorld 2.1, AutomationBench). SWE-Bench Pro e GPQA Diamond non riportati per questa generazione. Claude Opus 5.5 ($4/$20) resta il default raccomandato per la maggior parte dei workload.",
       "lmarenaRank": 1,
       "domain": "claude.ai"
     },
     {
       "id": "chatgpt",
       "provider": "OpenAI",
-      "name": "GPT-6 Astra",
-      "releaseDate": "2026-09-03",
-      "tagline": "Nuovo flagship OpenAI, prima generazione GPT-6 (3 set 2026), classificato 'Critical' per rischio cyber nel Preparedness Framework OpenAI. Famiglia a quattro livelli: Astra (flagship, $10/$50), GPT-6.1 Sol ($2/$10, ora default in Codex CLI), GPT-6.1 Terra (26 ott 2026, $1/$5, computer use/visual/coding), GPT-6 Luna ($0.10/$0.50).",
+      "name": "GPT-6.2 Astra",
+      "releaseDate": "2026-11-17",
+      "tagline": "Aggiornamento del flagship OpenAI (17 nov 2026): prezzo tagliato a $8/$40 per 1M (da $10/$50 di GPT-6 Astra, -20%), affiancato da GPT-6.2 Sol (prezzo invariato $2/$10, ora default in ChatGPT Work/Codex). Entrambi classificati 'Critical' per rischio cyber nel Preparedness Framework OpenAI, come la generazione precedente. GPT-6.1 Terra ($1/$5) e GPT-6 Luna ($0.10/$0.50) restano i livelli inferiori della famiglia.",
       "contextWindow": "1.05M token (922K input) · 128K output",
-      "apiInputPer1M": 10,
-      "apiOutputPer1M": 50,
+      "apiInputPer1M": 8,
+      "apiOutputPer1M": 40,
       "supportsImages": true,
       "supportsVideo": true,
       "supportsCode": true,
@@ -115,23 +102,23 @@
       "dataResidency": "US ed EU (data residency per Enterprise/API)",
       "trainingPolicy": "Nessun training su dati business/API per default (Enterprise e API)",
       "strengths": [
-        "Prima generazione GPT-6: salto generazionale rispetto a GPT-5.6 Sol secondo OpenAI",
-        "Famiglia a 4 livelli (Astra/Sol/Terra/Luna); GPT-6.1 Terra (26 ott 2026) specializzato su computer use e lavoro d'ufficio a $1/$5 per 1M",
-        "GPT-6.1 Sol e' diventato il modello default in Codex CLI a $2/$10 per 1M",
-        "Context window 1.05M token (922K input / 128K output)"
+        "Prezzo Astra tagliato del 20% a $8/$40 per 1M (da $10/$50); GPT-6.2 Sol invariato a $2/$10, circa 1/5 del costo di Astra su FrontierCode 2.0 a parita' di effort massimo secondo OpenAI",
+        "Secondo OpenAI, Astra guadagna 6,2 punti sui benchmark testati da OpenAI usando il 22% di token di output in meno rispetto a GPT-6 Astra; Sol guadagna 5,3 punti su GPT-6.1 Sol",
+        "Disponibile in ChatGPT Work e Codex su Plus/Pro/Enterprise/Edu; via API come gpt-6.2-astra/gpt-6.2-sol",
+        "Context window 1.05M token (922K input / 128K output) invariato"
       ],
       "weaknesses": [
-        "SWE-Bench Pro non pubblicato da OpenAI per Astra: il confronto diretto con Claude su coding agentico resta impossibile",
-        "Primo modello OpenAI classificato 'Critical' per rischio cyber nel Preparedness Framework; il system card ufficiale segnala monitorabilita' ridotta rispetto a GPT-5.6 Sol",
-        "I valutatori di sicurezza indipendenti (Apollo Research/UK AISI) hanno avuto solo ~3 giorni per la revisione pre-lancio",
-        "Free/Go restano su livelli inferiori della famiglia; Astra richiede piano a pagamento"
+        "SWE-Bench Pro non pubblicato da OpenAI per questa generazione: confronto diretto con Claude su coding agentico resta impossibile",
+        "Entrambi i modelli classificati 'Critical' per rischio cyber nel Preparedness Framework, come GPT-6 Astra",
+        "I guadagni percentuali su benchmark sono dichiarati da OpenAI stessa, senza replica indipendente pubblicata al momento della rilevazione",
+        "Free/Go restano su livelli inferiori della famiglia; Astra/Sol richiedono piano a pagamento"
       ],
       "bestFor": [
         "Casi d'uso generalisti e multimodali",
-        "Computer use e lavoro d'ufficio con GPT-6.1 Terra",
+        "Coding agentico a costo contenuto con GPT-6.2 Sol",
         "Team gia' su ecosistema OpenAI/Azure/Codex"
       ],
-      "verdict": "GPT-6 Astra (3 set 2026): nuovo flagship OpenAI, $10/$50 per 1M, classificato 'Critical' per rischio cyber con monitorabilita' ridotta secondo il system card ufficiale; nessun SWE-Bench Pro pubblicato. La famiglia GPT-6.1 Sol/Terra ($2/$10, $1/$5) e GPT-6 Luna copre i livelli inferiori.",
+      "verdict": "GPT-6.2 Astra e GPT-6.2 Sol (17 nov 2026): Astra tagliato a $8/$40 per 1M (-20% da GPT-6 Astra), Sol invariato a $2/$10; entrambi ancora classificati 'Critical' per rischio cyber. Nessun SWE-Bench Pro pubblicato. GPT-6.1 Terra ($1/$5) e GPT-6 Luna ($0.10/$0.50) coprono i livelli inferiori.",
       "lmarenaRank": 3,
       "domain": "openai.com"
     },
@@ -289,33 +276,32 @@
     {
       "id": "qwen",
       "provider": "Alibaba",
-      "name": "Qwen3.8-Max",
-      "releaseDate": "2026-08-03",
-      "tagline": "Nuovo flagship Alibaba, GA dal 3 ago 2026 (succede a Qwen 3.7-Max): 2.4T parametri totali, ~95B attivi, multimodale (testo/immagini/video). Pesi aperti pubblicati il 12 ago 2026 su Hugging Face/ModelScope (checkpoint FP8 inclusi) insieme al piu' piccolo Qwen3.8-27B (14 ago) — prima volta che un modello della classe Qwen-Max viene rilasciato open-weight.",
+      "name": "Qwen4-Max",
+      "releaseDate": "2026-11-16",
+      "tagline": "Nuovo flagship Alibaba (GA 16 nov 2026), succede a Qwen3.8-Max: architettura MoE con visione nativa, context 1M token. Prezzo tagliato a $1.5/$4.5 per 1M (da $2/$6), cached input $0.075/M. Inverte la strategia della generazione precedente: pesi CHIUSI (solo API/app Alibaba); Alibaba dichiara che modelli Qwen4 piu' piccoli saranno rilasciati open-weight 'a breve', nessuna data confermata.",
       "contextWindow": "1M token",
-      "apiInputPer1M": 2,
-      "apiOutputPer1M": 6,
+      "apiInputPer1M": 1.5,
+      "apiOutputPer1M": 4.5,
       "supportsImages": true,
       "supportsVideo": true,
       "supportsCode": true,
       "supportsAgents": true,
       "strengths": [
-        "GPQA Diamond 92.6%: alla pari di Claude Fable 5, dietro solo a GPT-5.6 Sol (94.1%)",
-        "Terminal-Bench 2.1 86.6%: tra i migliori su coding agentico",
-        "Prezzo API tagliato a $2/$6 per 1M (da $2.5/$7.5 di Qwen 3.7-Max), cached input $0.25/M",
-        "Multimodale nativo (testo, immagini, video) su context 1M token",
-        "Prima release Qwen-Max con pesi aperti: pubblicati il 12 ago 2026 su Hugging Face/ModelScope, checkpoint FP8 inclusi"
+        "Prezzo tagliato a $1.5/$4.5 per 1M (da $2/$6 di Qwen3.8-Max), cached input $0.075/M: tra i flagship piu' economici monitorati",
+        "Nuova architettura MoE con visione nativa su context 1M token",
+        "Disponibile in modalita' thinking e non-thinking allo stesso prezzo"
       ],
       "weaknesses": [
-        "SWE-Bench Pro 67.7%: sotto Claude Fable 5 (80.3%) sul coding agentico puro",
-        "Necessita hardware enterprise per self-hosting con pesi aperti (2.4T parametri totali, 95B attivi)"
+        "Pesi CHIUSI: inversione rispetto a Qwen3.8-Max, che era stato il primo Qwen-Max open-weight; nessuna data per l'open-weight dei modelli Qwen4 piu' piccoli promesso da Alibaba",
+        "Nessuno score ufficiale SWE-Bench Pro o GPQA Diamond pubblicato da Alibaba per Qwen4-Max al momento della rilevazione: non comparabile sui benchmark monitorati, punteggi rimossi dalla tabella benchmark",
+        "Dati di pricing/specifiche verificati solo su fonti secondarie convergenti (TechNode, eWeek, WebProNews): sito ufficiale Alibaba Cloud non raggiungibile in questa sessione di ricerca"
       ],
       "bestFor": [
-        "Reasoning agentico di livello enterprise",
+        "Reasoning agentico di livello enterprise via API",
         "Task multilingua e mercato APAC",
-        "Analisi long-context e carichi multimodali"
+        "Analisi long-context e carichi multimodali con visione nativa"
       ],
-      "verdict": "Qwen3.8-Max (3 ago 2026): nuovo flagship Alibaba, 2.4T parametri (95B attivi), GPQA Diamond 92.6% alla pari di Fable 5, prezzo tagliato a $2/$6 per 1M. Pesi aperti pubblicati il 12 ago 2026, prima volta per la classe Qwen-Max; il piu' piccolo Qwen3.8-27B segue il 14 ago.",
+      "verdict": "Qwen4-Max (GA 16 nov 2026): nuovo flagship Alibaba, prezzo tagliato a $1.5/$4.5 per 1M (da $2/$6). A differenza di Qwen3.8-Max i pesi sono chiusi; Alibaba promette modelli Qwen4 minori open-weight 'a breve', nessuna data. Nessuno score ufficiale SWE-Bench Pro/GPQA Diamond pubblicato per questa generazione.",
       "lmarenaRank": 0,
       "domain": "qwen.ai"
     },
@@ -357,7 +343,7 @@
       "provider": "Moonshot AI",
       "name": "Kimi K3.1 Pro",
       "releaseDate": "2026-10-23",
-      "tagline": "Nuova iterazione del flagship Moonshot AI (23 ott 2026), succede a K3: prezzo tagliato a $2/$10 per 1M (da $3/$15), variante Highspeed a $4/$20. Pesi aperti promessi per il 4 nov 2026 (non confermati pubblicati al momento della rilevazione).",
+      "tagline": "Nuova iterazione del flagship Moonshot AI (23 ott 2026), succede a K3: prezzo tagliato a $2/$10 per 1M (da $3/$15), variante Highspeed a $4/$20. Pesi aperti pubblicati il 4-5 nov 2026 su Hugging Face (moonshotai/Kimi-K3.1-Pro, formato MXFP4), confermando la promessa fatta al lancio.",
       "contextWindow": "1M token",
       "apiInputPer1M": 2,
       "apiOutputPer1M": 10,
@@ -369,19 +355,19 @@
         "Prezzo tagliato a $2/$10 per 1M (da $3/$15 di K3), cache-hit a $0.20",
         "Variante Highspeed disponibile a $4/$20 per workload a bassa latenza",
         "Context 1M token invariato",
-        "Pesi aperti promessi per il 4 nov 2026, in continuita' con la strategia open-weight di K3"
+        "Pesi aperti pubblicati il 4-5 nov 2026 su Hugging Face (2.8T parametri totali, 104B attivi, formato MXFP4), confermando la strategia open-weight di K3"
       ],
       "weaknesses": [
-        "Pesi aperti non ancora confermati pubblicati alla data della rilevazione (promessa Moonshot per il 4 nov 2026)",
+        "Licenza pesi aperti non standard ('Kimi K3.1-Pro License'): richiede accordo commerciale separato per provider MaaS con fatturato aggregato oltre $20M su 12 mesi",
         "Benchmark aggiornati (Terminal-Bench 2.1/FrontierSWE) non ancora pubblicati ufficialmente per K3.1 Pro: i punteggi di K3 non sono piu' rappresentativi",
         "Nessun input video nativo"
       ],
       "bestFor": [
         "Coding long-horizon e orchestrazione multi-agente",
-        "Deployment self-hosted di un modello open-weight di fascia alta (una volta pubblicati i pesi)",
+        "Deployment self-hosted di un modello open-weight di fascia alta",
         "Workflow agentici complessi a costo inferiore rispetto a K3"
       ],
-      "verdict": "Kimi K3.1 Pro (23 ott 2026): succede a K3 con prezzo tagliato a $2/$10 per 1M (variante Highspeed $4/$20). Pesi aperti promessi per il 4 nov 2026, non confermati pubblicati al momento della rilevazione; benchmark aggiornati non ancora pubblicati ufficialmente.",
+      "verdict": "Kimi K3.1 Pro (23 ott 2026): succede a K3 con prezzo tagliato a $2/$10 per 1M (variante Highspeed $4/$20). Pesi aperti pubblicati il 4-5 nov 2026 su Hugging Face (2.8T/104B attivi, MXFP4), licenza non standard con soglia di fatturato per MaaS; benchmark aggiornati non ancora pubblicati ufficialmente.",
       "lmarenaRank": 0,
       "domain": "moonshot.ai"
     },
@@ -432,8 +418,11 @@
         "Memory cross-chat",
         "Writing blocks e code blocks (Canvas deprecato giu 2026; scrittura e codice ora integrati nella chat)",
         "Generazione immagini",
-        "Modello core aggiornato a GPT-6 Astra (3 set 2026, $10/$50 per 1M); famiglia GPT-6.1 Sol ($2/$10, default in Codex CLI), GPT-6.1 Terra (26 ott 2026, $1/$5, computer use/visual/coding), GPT-6 Luna ($0.10/$0.50)",
+        "Modello core aggiornato a GPT-6.2 Astra (17 nov 2026, $8/$40 per 1M, -20% da GPT-6 Astra) e GPT-6.2 Sol (prezzo invariato $2/$10, ora default in ChatGPT Work/Codex); GPT-6.1 Terra (26 ott 2026, $1/$5) e GPT-6 Luna ($0.10/$0.50) restano i livelli inferiori",
         "ChatGPT Images 2.6 (4 nov 2026): due nuovi modelli immagine, GPT-Image-2.6 Flare (fino al 50% piu' rapido) e GPT-Image-2.6 Sunburst (qualita'/coerenza superiore); GIF animate native, immagini di riferimento riusabili, editing a livello di frame; rollout globale su tutti i piani ChatGPT/Codex",
+        "ChatGPT Business Hub (GA, 10 nov 2026): i titolari/rappresentanti autorizzati rivendicano la propria azienda su ChatGPT; gli agenti vanno revisionati e pubblicati prima di poter chattare con i clienti",
+        "ChatGPT Wallet (rollout graduale, 13 nov 2026): l'agente ChatGPT effettua acquisti per conto dell'utente con una credenziale di pagamento sostitutiva; al momento solo Pro 18+ US con carta e indirizzo di fatturazione statunitensi",
+        "Advanced Voice Mode e Standard Voice Mode verso il ritiro il 11 dic 2026 (annuncio di deprecazione, non ancora in vigore)",
         "Free e Go passati a GPT-5.6 Luna come modello default (6 ago 2026); chat testuali senza limite di messaggi dalla settimana del 10 ago 2026 (prima ~10 msg/5h), con pulsante Think per domande piu' difficili",
         "GPT-5.6 Sol in chat ritarato (6 ago 2026) per maggiore affidabilita' sui fatti e risposte piu' mirate; nuovo slider di effort per scegliere quanto ragionamento dedicare a ogni risposta (Plus/Pro)",
         "ChatGPT Work (9 lug 2026): agente autonomo che completa task multi-ora su piu' app/file (documenti, fogli, presentazioni, siti), con automazioni pianificate ricorrenti; rollout da Pro/Enterprise/Edu a Plus/Business",
@@ -457,7 +446,11 @@
         "Connettori MCP (Drive, Gmail, Notion, ecc.)",
         "Dynamic workflows su Claude Code (multi-step agentico con sottoagenti paralleli)",
         "Claude Tag (beta Enterprise/Team, 23 giu 2026): agente @Claude in Slack con identita' condivisa, memoria e modalita' ambient proattiva",
-        "Modello core aggiornato a Claude Fable 5.1 (1 set 2026, stesso prezzo $10/$50 di Fable 5)",
+        "Modello core aggiornato a Claude Fable 5.2 (9 nov 2026, $8/$40 per 1M, da $10/$50 di Fable 5.1); affiancato da Claude Mythos 5.2 riservato a organizzazioni verificate",
+        "Claude Meetings (beta, Team/Enterprise, 12 nov 2026): Claude partecipa a Google Meet come membro visibile, prende note, risponde a domande e crea doc/whiteboard/slide in tempo reale",
+        "Computer use (beta, Team/Enterprise, 20 nov 2026): Claude vede lo schermo e opera nelle app desktop autorizzate",
+        "Release channels in Claude Desktop (17 nov 2026): scelta tra canale Stable e Latest (aggiornamenti giornalieri)",
+        "Monthly recap in GA su web/Desktop/mobile su tutti i piani (24 nov 2026); Artifacts installabili come app standalone su Mac/Windows (beta); invio file alle app connesse (beta)",
         "Claude Opus 5.5 (22 set 2026): $4/$20 per 1M (da $5/$25 di Opus 5), prestazioni al livello di Fable 5.1 per la maggior parte dei workload; ora il modello raccomandato di default",
         "Claude Sonnet 5.5 (28 set 2026): $2/$10 per 1M invariato, 30%+ piu' rapido e fino al 30% piu' economico di Sonnet 5 su task tipici; default su Free e Pro",
         "Claude Haiku 5.5 (7 ott 2026): da $0.10/$0.50 per 1M su prompt fino a 100K, ~75% piu' economico di Haiku 4.5, il modello piccolo piu' veloce e capace della linea",
@@ -731,7 +724,7 @@
       "category": "Immagini",
       "name": "Adobe Firefly",
       "url": "https://www.adobe.com/it/products/firefly.html",
-      "oneLiner": "Suite generativa Adobe per immagini e grafica, sicura per uso commerciale."
+      "oneLiner": "Studio creativo AI Adobe (Adobe MAX, 10 nov 2026): Creative Agent orchestra i tool Adobe e modelli di terze parti, nuovo Firefly AI Assistant (beta); sicura per uso commerciale."
     },
     {
       "category": "Immagini",
@@ -807,9 +800,9 @@
     },
     {
       "category": "Video",
-      "name": "HeyGen",
+      "name": "HeyGen (Avatar 6)",
       "url": "https://www.heygen.com/",
-      "oneLiner": "Crea video con avatar AI parlanti e doppiaggio multilingua a partire da uno script."
+      "oneLiner": "Crea video con avatar AI parlanti e doppiaggio multilingua; Avatar 6 (17 nov 2026) porta output nativo 2K e nessun limite di durata fisso."
     },
     {
       "category": "Video",
@@ -839,7 +832,7 @@
       "category": "Audio",
       "name": "ElevenLabs",
       "url": "https://elevenlabs.io/",
-      "oneLiner": "Sintesi vocale e voice cloning con Eleven v4 (28 set 2026, 90+ lingue) ed Eleven Realtime v1 (20 ott 2026, speech-to-speech a bassissima latenza, API OpenAI-compatible)."
+      "oneLiner": "Sintesi vocale e voice cloning con Eleven v4 ed Eleven Realtime v1; Scribe v3 e Scribe v3 Live (10 nov 2026) aggiungono speaker diarization a speech-to-text registrato e realtime."
     },
     {
       "category": "Audio",
@@ -921,9 +914,9 @@
     },
     {
       "category": "Coding",
-      "name": "OpenAI Codex (GPT-6.1 Sol)",
+      "name": "OpenAI Codex (GPT-6.2 Sol)",
       "url": "https://openai.com/codex/",
-      "oneLiner": "Agente di coding unificato OpenAI (terminale, IDE, web); default aggiornato a GPT-6.1 Sol ($2/$10 per 1M), con GPT-6 Astra selezionabile a prezzo pieno."
+      "oneLiner": "Agente di coding unificato OpenAI (terminale, IDE, web); default aggiornato a GPT-6.2 Sol ($2/$10 per 1M, prezzo invariato), con GPT-6.2 Astra selezionabile a $8/$40."
     },
     {
       "category": "Coding",
@@ -1351,23 +1344,18 @@
       "description": "Risoluzione autonoma di issue software reali (coding agentico).",
       "unit": "%",
       "lowerIsBetter": false,
-      "scores": [
-        {
-          "modelId": "qwen",
-          "value": 67.7
-        }
-      ]
+      "scores": []
     },
     {
       "id": "computer-use",
-      "name": "Computer Use (OSWorld 2.0)",
-      "description": "Controllo autonomo di un computer in task reali (OSWorld 2.0, partial).",
+      "name": "Computer Use (OSWorld 2.1)",
+      "description": "Controllo autonomo di un computer in task reali (OSWorld 2.1, partial).",
       "unit": "%",
       "lowerIsBetter": false,
       "scores": [
         {
           "modelId": "claude",
-          "value": 77.9
+          "value": 89.3
         }
       ]
     },
@@ -1378,10 +1366,6 @@
       "unit": "%",
       "lowerIsBetter": false,
       "scores": [
-        {
-          "modelId": "qwen",
-          "value": 92.6
-        },
         {
           "modelId": "deepseek",
           "value": 90.8
@@ -1411,6 +1395,29 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "summary": "Nota metodologica: in questa sessione diversi domini ufficiali (openai.com, help.openai.com, ai.google.dev, blog.google, x.ai, docs.x.ai, ai.meta.com, api-docs.deepseek.com, alibabacloud.com, mistral.ai, docs.z.ai, arena.ai, lmarena.ai) non erano raggiungibili in fetch diretto per restrizioni di rete della sandbox; dove indicato, i dati sono stati verificati tramite ricerca web con citazione diretta del contenuto della pagina ufficiale o tramite piu' fonti secondarie indipendenti e convergenti (mai stime). Anthropic: modello claude aggiornato da Claude Fable 5.1 a Claude Fable 5.2 (9 nov 2026, verificato direttamente su platform.claude.com e anthropic.com): prezzo tagliato a $8/$40 per 1M (da $10/$50), fast mode opzionale a $16/$80; guadagni su benchmark proprietari Anthropic (FrontierSWE v2 69.9% da 56.3%, OSWorld 2.1 89.3% partial da 83.5%, AutomationBench 51.4% da 31.4%, Humanity's Last Exam con tool 74.2% da 65.6%); nessuno SWE-Bench Pro/GPQA Diamond pubblicato. Claude Mythos 5.2 affiancato (stesso modello, safeguard cyber/bio rafforzati, riservato a organizzazioni verificate). Claude Opus 5.5 resta il default raccomandato. App Claude: Claude Meetings (beta, 12 nov, partecipa a Google Meet), Computer use (beta, 20 nov), release channels in Desktop (17 nov), Monthly recap in GA e Artifacts come app standalone (24 nov) - tutto verificato su support.claude.com/release-notes. OpenAI: modello chatgpt aggiornato da GPT-6 Astra a GPT-6.2 Astra (17 nov 2026): prezzo tagliato del 20% a $8/$40 per 1M; GPT-6.2 Sol affiancato a prezzo invariato ($2/$10, ora default in ChatGPT Work/Codex); entrambi restano classificati 'Critical' per rischio cyber. Dati verificati via ricerca con citazione diretta della pagina openai.com (fetch diretto non disponibile in sandbox). App ChatGPT: Business Hub in GA (10 nov), Wallet in rollout graduale (13 nov, solo Pro 18+ US), ritiro di Advanced/Standard Voice Mode annunciato per l'11 dic 2026. Google: nessuna variazione confermata al modello gemini; Gemini 4 Argon resta a pricing intro $2/$10 per 1M, l'aumento a $4/$20 annunciato per il 1 dic 2026 non e' ancora in vigore alla data della rilevazione (29 nov). Alibaba: CAMBIO MAGGIORE, modello qwen aggiornato da Qwen3.8-Max a Qwen4-Max (GA 16 nov 2026): nuova architettura MoE con visione nativa, context 1M; prezzo tagliato a $1.5/$4.5 per 1M (da $2/$6); a differenza della generazione precedente i pesi sono CHIUSI (Qwen3.8-Max era stato il primo Qwen-Max open-weight), Alibaba promette modelli Qwen4 minori open-weight 'a breve' senza data; nessuno score ufficiale SWE-Bench Pro/GPQA Diamond pubblicato per questa generazione (punteggi di Qwen3.8-Max rimossi dalla tabella benchmark, ora vuota per swe-bench-pro). Dati verificati su piu' fonti secondarie indipendenti convergenti (TechNode, eWeek, WebProNews, Alibaba Cloud via ricerca), fetch diretto ad alibabacloud.com non disponibile in sandbox. Moonshot AI: Kimi K3.1 Pro, i pesi aperti promessi per il 4 nov sono stati effettivamente pubblicati il 4-5 nov 2026 su Hugging Face (2.8T parametri totali, 104B attivi, formato MXFP4) sotto licenza 'Kimi K3.1-Pro License' non standard (soglia di fatturato $20M/12 mesi per provider MaaS); risolve lo stato 'promesso, non confermato' della settimana precedente. Tools: Adobe Firefly ampliato ad Adobe MAX (10 nov, Creative Agent/Firefly AI Assistant beta); ElevenLabs lancia Scribe v3 e Scribe v3 Live (10 nov, prima diarization su modello realtime); HeyGen lancia Avatar 6 (17 nov, output 2K nativo, nessun limite di durata fisso); OpenAI Codex passa a GPT-6.2 Sol come default. SpaceXAI/Grok, Meta/Llama, DeepSeek (nessuna variazione al pricing core, solo prodotti API accessori non verificati su fonte primaria e quindi non recepiti), Mistral, Z.AI/GLM: nessuna variazione verificata dall'8 nov. LMArena overall: ranking ancora non riverificabile in modo affidabile (lmarena.ai/arena.ai non raggiungibili in sandbox, solo fonti secondarie discordanti su chi sia #1 tra le linee Gemini 4 Carbon/Argon/Neon e Claude Opus 5.5); valori lasciati invariati in attesa di conferma diretta. Nessuna variazione verificata per containers/decisionTree/benchmarkLinks, Perplexity, Grok (app), NotebookLM/Gemini Notebook, Gamma, Pomelli, Mixboard, Google AI Studio, Zapier Agents, n8n, Lovable, Transcript LOL, Midjourney, Ideogram, FLUX.2, Canva, Google Flow/Veo, Runway, Suno, Grok Build, Warp, Factory, Replit, Cursor.",
+      "sources": [
+        "https://platform.claude.com/docs/en/models/overview",
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/news",
+        "https://support.claude.com/en/articles/12138966-release-notes",
+        "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+        "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/",
+        "https://www.eweek.com/news/alibaba-qwen4-max-features-pricing/",
+        "https://www.webpronews.com/alibaba-qwen4-max-closed-weights-api-pricing/",
+        "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+        "https://news.adobe.com/news/2026/11/adobe-firefly-expands",
+        "https://elevenlabs.io/blog/scribe-v3",
+        "https://docs.x.ai/release-notes",
+        "https://api-docs.deepseek.com/updates/",
+        "https://arena.ai/leaderboard/text"
+      ]
+    },
     {
       "date": "2026-11-08",
       "summary": "Aggiornamento cumulativo (radar fermo dall'23 ago, coprendo 11 settimane). Anthropic: modello claude aggiornato da Fable 5 a Claude Fable 5.1 (1 set 2026, stesso prezzo $10/$50, nuovi benchmark Terminal-Bench 4.0 55.8% e OSWorld 2.0 77.9% partial; SWE-Bench Pro e GPQA Diamond non piu' riportati da Anthropic per questa generazione); affiancato da Claude Opus 5.5 (22 set, $4/$20, ora default raccomandato), Claude Sonnet 5.5 (28 set, $2/$10) e Claude Haiku 5.5 (7 ott, da $0.10/$0.50). Claude Duet (21 ott, research preview, agente always-on su Opus 5.5) e Agent Skills donate alla Agentic AI Foundation (22 ott). Claude Code: fast mode Opus 4.8 in deprecazione (rimozione 30 nov), ultrathink a effort xhigh sulla serie 5.x. OpenAI: modello chatgpt aggiornato da GPT-5.6 Sol a GPT-6 Astra (3 set 2026, $10/$50, prima generazione GPT-6, classificato 'Critical' per rischio cyber con monitorabilita' ridotta secondo il system card ufficiale; nessun SWE-Bench Pro pubblicato); famiglia GPT-6.1 Sol ($2/$10, ora default Codex CLI), GPT-6.1 Terra (26 ott, $1/$5), GPT-6 Luna ($0.10/$0.50). ChatGPT Images 2.6 (4 nov): modelli Flare/Sunburst con GIF animate e immagini di riferimento. Google: modello gemini aggiornato da Gemini 3.7 Flash a Gemini 4 Argon (GA 13 ott 2026, nuovo flagship): pricing intro $2/$10 per 1M fino al 30 nov (poi $4/$20), context 1.05M condiviso; nessuno score GPQA Diamond/SWE-Bench Pro confermato su fonte primaria Google al momento della rilevazione. Gemini 4 Carbon (cybersecurity, 28 ott) resta riservato a organizzazioni verificate (Fairwind Program), nessuna GA pubblica. SpaceXAI: modello grok aggiornato da Grok 4.6 a Grok 4.7 (21 set 2026), prezzo $2/$6 invariato, aggiunto a GitHub Copilot lo stesso giorno; GPQA Diamond per 4.7 non confermato su fonte ufficiale (dati terzi contrastanti). Grok Voice aggiornato a Voice 3.0 (14 ott); Grok Imagine Video 1.5 ora GA (1080p nativo). Meta: modello llama aggiornato da Muse Spark 1.1 a Muse Spark 1.3 (2 set 2026), prezzo invariato $1.25/$4.25, JobBench 64.9 e OSWorld 2.0 66.9 (variante max) secondo lo scorecard di lancio Meta. Moonshot AI: modello kimi aggiornato da K3 a Kimi K3.1 Pro (23 ott 2026), prezzo tagliato a $2/$10 (da $3/$15); pesi aperti promessi per il 4 nov, non confermati pubblicati al momento della rilevazione. Z.AI: modello glm aggiornato da GLM-5.2 a GLM-5.3 (pesi pubblicati 28 ago 2026, pricing confermato invariato $1.40/$4.40, open-weight MIT 753B/40B attivi); nessuno score SWE-bench Pro ufficiale per questa generazione. Mistral: modello mistral aggiornato da Medium 3.5 a Mistral Large 4 ('Le Chonk', 6 ott 2026): context esteso a 1M (da 256K), prezzo tagliato a $0.7/$2.1 (da $1.5/$7.5), open-weight MoE 1.05T/52B attivi con encoder visione 1.6B. DeepSeek: V4 Pro invariato ($1.32/$3.96 picco/$0.66/$1.98 off-peak), affiancato dal 17 ott da DeepSeek-V4.1-Flash-1017 (variante ancora piu' economica). Alibaba: Qwen3.8-Max confermato invariato (pricing e benchmark); Qwen4 annunciato ad Apsara (set 2026) ma ancora in training, nessuna data di rilascio. Tools: rimosso Sora 2 dal catalogo (shutdown app/API confermato da OpenAI, 26 apr/24 set 2026, nessun successore annunciato); Suno v5.5 -> v6 (9 set, musica licenziata); Cursor 2.0 -> 3.0 (Composer 2.5 invariato); ElevenLabs aggiornato a Eleven v4/Realtime v1; OpenAI Codex e Grok Build aggiornati ai modelli correnti (GPT-6.1 Sol, Grok 4.7); Grok Imagine Video 1.5 da preview a GA. Benchmark: a seguito dei cambi generazionali su quasi tutti i vendor, rimossi dalle tabelle swe-bench-pro/computer-use/gpqa-diamond i punteggi legati a modelli ora superati e privi di uno score ufficiale pubblicato per la nuova generazione (niente stime); restano solo le cifre verificate per il modello attualmente in scheda. LMArena overall: ranking non riverificabile in modo affidabile questa settimana (fonti terze contrastanti su chi sia #1 tra Gemini 4 Argon/Carbon e la linea Claude 5.5/Mythos); valori lasciati invariati in attesa di conferma da lmarena.ai/arena.ai. Nessuna variazione verificata per containers/decisionTree/benchmarkLinks, Perplexity, Zapier Agents, n8n, Lovable, Transcript LOL, Gamma, Midjourney (resta V8.1), Runway (resta Gen-4.5), FLUX.2, Adobe Firefly, HeyGen, Google AI Studio, NotebookLM/Gemini Notebook, Pomelli, Mixboard.",
