@@ -3,7 +3,7 @@ name: Formal Verification / Theorem Proving assistito da LLM
 aliases: [formal verification, theorem proving, dimostrazione formale, formalizzazione matematica, Lean proof, autoformalizzazione, computer-checked proof, theorem formalization]
 categoria: tecnica
 created: 2026-09-12
-last_updated: 2026-09-12
+last_updated: 2026-12-01
 ---
 
 # Formal Verification / Theorem Proving assistito da LLM
@@ -75,6 +75,10 @@ Esempio 3: uso pratico per chi costruisce sistemi di verifica software. Un'organ
 - MiniMax, "MaxProof: population-level test-time scaling per il ragionamento matematico", giugno 2026 — vedi `./evaluation-benchmark.md`, aggiornamento 2026-06-15.
 
 ## Aggiornamenti
+
+### 2026-12-01
+
+Google DeepMind rilascia AlphaProof Code, estensione pratica dello stesso ciclo genera-verifica-correggi dalla matematica pura al software di produzione: un esperto umano definisce la specifica, gruppi di agenti AI producono la dimostrazione che l'implementazione la rispetta, il kernel Lean la verifica. Caso di studio: libsignal (il codice del protocollo di Signal), verificato fino al codice compilato in esecuzione sui dispositivi, in quattro settimane contro gli anni tipici di un team di esperti, con oltre 6 milioni di righe di dimostrazione prodotte. Come test di validita', due bug storici reintrodotti in una copia isolata del codice sono stati correttamente dimostrati insicuri dal sistema. E' il primo caso tracciato in questa scheda di applicazione del metodo alla verifica di un algoritmo crittografico di produzione invece che a un teorema matematico — esattamente il caso d'uso descritto come "Esempio 3" qui sotto. Annuncio datato 10 novembre 2026, recuperato come missed coverage nel digest del 1 dicembre. [Digest 2026-12-01](../../digest/2026/12/01.md)
 
 ### 2026-09-12
 
