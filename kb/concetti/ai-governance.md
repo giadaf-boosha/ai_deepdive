@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-24
+last_updated: 2026-12-27
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-27
+
+La governatrice di New York Kathy Hochul firma il 23-24 dicembre la Responsible Data Center Development Act, primo caso in questa scheda di regolazione statale USA rivolta all'infrastruttura fisica dei data center invece che al modello AI o al suo utilizzo. I data center da 20 megawatt in su devono coprire almeno il 70% del consumo energetico con rinnovabili entro il 2040, pena la perdita delle agevolazioni fiscali statali e dell'accesso a tariffe idroelettriche scontate della New York Power Authority; le utility devono creare una classe tariffaria separata per i grandi data center, cosi' che gli utenti residenziali non sussidino gli aggiornamenti di rete necessari ad alimentarli. La legge estende anche la moratoria gia' in vigore sui nuovi impianti hyperscale (soglie riportate in modo discordante tra le fonti, 36 o 50 megawatt) e introduce contributi comunitari legati al consumo energetico per gli impianti piu' grandi. Rispetto a tutti i meccanismi gia' tracciati in questa scheda — export control su modelli-servizio, AI Act risk-based, cause giudiziarie su modelli "high-risk" (16 dicembre, aggiornamento precedente) — qui la leva regolatoria e' l'energia e il territorio: lo stato non decide se un modello puo' essere addestrato o distribuito, ma a quali condizioni infrastrutturali l'impianto fisico che lo addestra puo' esistere e consumare risorse condivise. [Digest 2026-12-27](../../digest/2026/12/27.md)
 
 ### 2026-12-16
 
