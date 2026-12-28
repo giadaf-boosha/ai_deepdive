@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2026-12-24
+last_updated: 2026-12-28
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2026-12-28
+
+Trump rifiuta il 27 dicembre di firmare l'Export Controls Modernization Act of 2026 — il regime di licenze per semiconduttori AI verso Cina, Russia, Iran e Corea del Nord approvato dal Congresso il 20-21 dicembre e gia' tracciato nell'aggiornamento precedente — ma non lo veta nemmeno, lasciando che diventi legge senza la sua firma a inizio gennaio 2027 secondo il meccanismo costituzionale per cui un disegno di legge non firmato ne' vetato entro il termine diventa comunque legge. Su Truth Social Trump definisce la legge superflua e dannosa per le relazioni USA-Cina, invertendo la posizione espressa il 24 dicembre quando aveva dichiarato l'intenzione di firmarla. E' il primo caso in questa scheda in cui un provvedimento di export control federale si conclude con un'inazione presidenziale deliberata invece che con una firma, un veto, o un ordine esecutivo diretto: un quarto esito possibile, distinto dalla firma attesa, dal veto e dall'ordine diretto (caso Fable 5/Mythos 5, giugno), che comunque non impedisce alla legge di entrare in vigore. [Digest 2026-12-28](../../digest/2026/12/28.md)
 
 ### 2026-12-16
 
