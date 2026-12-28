@@ -3,7 +3,7 @@ name: Evaluation / Benchmark AI
 aliases: [benchmark, eval, evaluation, valutazione LLM, AI benchmark, leaderboard]
 categoria: tecnica
 created: 2026-04-30
-last_updated: 2026-12-16
+last_updated: 2026-12-28
 ---
 
 # Evaluation / Benchmark AI
@@ -90,6 +90,10 @@ Per gli agenti il processo e' piu' complesso: lo stato esterno (database, browse
 - Xiong e Luo et al., "AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery", 2026. https://arxiv.org/abs/2604.25256
 
 ## Aggiornamenti
+
+### 2026-12-28
+
+OpenAI aggiorna il 23 dicembre il report "Research acceleration: The jagged frontier" (pubblicato la prima volta il 18 novembre), aggiungendo sette modelli interni non pubblicati al tracking della propria metrica ECI (adattamento interno dell'Epoch Capabilities Index): il punteggio del modello di punta sale di 22,3 punti nel 2026 (154,6 -> 176,9) contro i 9,4 punti del 2025, un'accelerazione attribuita in parte all'uso di agenti di ricerca interni. Il caso e' distinto dalla valutazione METR su Anthropic gia' tracciata qui (aggiornamento 2026-11-13) per la fonte della misurazione: qui e' il laboratorio stesso a riportare la propria metrica di capacita' su modelli non accessibili esternamente (nessuna verifica terza parte possibile), mentre METR era un valutatore indipendente con accesso diretto. Entrambi i casi misurano pero' la stessa categoria emergente — la velocita' con cui l'uso interno di AI accelera il proprio ciclo di R&D — distinta dai benchmark di capability pura su task isolati che compongono la maggior parte di questa scheda. [Digest 2026-12-28](../../digest/2026/12/28.md)
 
 ### 2026-12-16
 

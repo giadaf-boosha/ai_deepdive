@@ -3,7 +3,7 @@ name: Mixture of Experts
 aliases: [MoE, mixture-of-experts, mixture of experts, modello sparso, sparse model, expert routing]
 categoria: architettura
 created: 2026-06-01
-last_updated: 2026-12-18
+last_updated: 2026-12-28
 ---
 
 # Mixture of Experts
@@ -80,6 +80,10 @@ Quando un denso e' la scelta migliore. Per deployment su singola GPU, su edge o 
 Combinare gli assi di efficienza. MoE (sparsita' tra expert), quantizzazione (precisione ridotta dei pesi) e adaptive per-token compute (budget variabile) sono assi ortogonali e cumulabili. Un sistema di serving maturo li combina: un MoE quantizzato ad AWQ 4-bit con allocazione adattiva del compute per token e' lo stato dell'arte dell'ottimizzazione dell'inferenza nel 2026.
 
 ## Aggiornamenti
+
+### 2026-12-28
+
+Tencent apre il 24 dicembre i pesi di Hy4.1 Flash, MoE multimodale (testo, immagini) da 220 miliardi di parametri totali e 12 miliardi attivi per token (ratio 1:18), finestra di contesto a 1 milione di token, con variante quantizzata INT4 pubblicata in parallelo. Licenza Tencent Hy (non Apache 2.0 ne' MIT), a differenza della maggior parte dei MoE cinesi gia' tracciati in questa scheda. Le fonti secondarie concordano sui parametri architetturali ma divergono sulla data esatta (22 dicembre per la creazione dei repository Hugging Face, 24 per il rilascio effettivo dei pesi) e sul pricing API, non riconciliato tra le fonti consultate. Il caso estende il filone dei MoE "Flash" a bassa latenza (gia' tracciato per TML-Interaction-Small 276B-A12B) al caso di un laboratorio cinese che aggiorna la propria linea Flash con un ratio di sparsita' (1:18) intermedio rispetto ai modelli piu' estremi gia' tracciati qui (Kimi K3 1:56, LongCat-2.0 1:33). [Digest 2026-12-28](../../digest/2026/12/28.md)
 
 ### 2026-08-15
 
