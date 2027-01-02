@@ -3,7 +3,7 @@ name: AI Governance
 aliases: [AI governance, governance AI, export control AI, regolazione AI, AI regulation, AI policy, BIS AI, EAR AI models]
 categoria: regolazione
 created: 2026-06-14
-last_updated: 2027-01-01
+last_updated: 2027-01-02
 ---
 
 # AI Governance
@@ -72,6 +72,10 @@ Esempio 3: verifica della Responsible Scaling Policy prima di distribuire un mod
 - Wilson Sonsini, "Colorado Legislature Repeals and Replaces Colorado AI Act: What SB 189 Means for Your Business" (maggio 2026). https://www.wsgr.com/en/insights/colorado-legislature-repeals-and-replaces-colorado-ai-act-what-sb-189-means-for-your-business.html
 
 ## Aggiornamenti
+
+### 2027-01-02
+
+Entrano in vigore il 1 gennaio 2027 due nuove leggi AI statali USA. A New York il RAISE Act (Responsible AI Safety and Education Act, firmato da Hochul il 27 marzo 2026 dopo un emendamento di allineamento alla Transparency in Frontier Artificial Intelligence Act californiana) impone ai "large frontier developer" la pubblicazione di un framework di sicurezza, la registrazione presso lo stato e la segnalazione di incidenti critici, con vigilanza affidata a un nuovo ufficio AI del Department of Financial Services e sanzioni fino a $3 milioni per violazioni ripetute — prima menzione di questa legge in questa scheda. In Colorado la SB 26-189 (firmata da Polis il 14 maggio 2026, gia' tracciata negli aggiornamenti del 20 e 30 giugno 2026 come rinvio dell'entrata in vigore dal 30 giugno 2026 al 1 gennaio 2027) diventa oggi effettiva nella sua forma svuotata: sostituisce il Colorado AI Act del 2024 restringendo l'ambito alle "automated decision-making technology" per decisioni consequenziali ed eliminando risk management e impact assessment, enforcement affidato al solo Attorney General. Una causa pendente di xAI contro la norma coloradense resta una variabile aperta sui tempi di applicazione effettiva. [Digest 2027-01-02](../../digest/2027/01/02.md)
 
 ### 2026-12-16
 
